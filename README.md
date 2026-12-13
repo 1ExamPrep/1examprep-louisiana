@@ -43,7 +43,7 @@ The shelf on every page collects several packages into one cart link (`/cart/<id
 
 ## Launch checklist
 
-1. GitHub: Settings > Pages > Deploy from a branch > `main`, `/ (root)`. Custom domain `passyourlouisianacontractorexam.com` (CNAME is in the repo).
+1. GitHub: Settings > Pages > Deploy from a branch > `main`, `/ (root)`. Test at https://1examprep.github.io/1examprep-louisiana/ (all links are relative, so it works there). For the real domain, set `writeCname` to true in site-config.json, rebuild, push, and enter `passyourlouisianacontractorexam.com` under Pages > Custom domain.
 2. DNS: four A records 185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153; `www` CNAME `1examprep.github.io`. Then Enforce HTTPS.
 3. Dashboard: connect the site with collection 415587533, add the siteKey.
 4. Run Rankwork's Test page on a live license page, product page and blog post.

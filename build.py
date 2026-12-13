@@ -1130,7 +1130,10 @@ def machine_files():
             ag.append(f"- {p['nice']} | {p['tlabel']} | {money(p['price'])} | {SITE}{p['url']} | {p['cart']}")
         ag.append("")
     open("agents.md", "w").write("\n".join(ag))
-    open("CNAME", "w").write(SITE.split("//")[1] + "\n")
+    if CFG.get("writeCname"):
+        open("CNAME", "w").write(SITE.split("//")[1] + "\n")
+    elif os.path.exists("CNAME"):
+        os.remove("CNAME")
     open(".nojekyll", "w").write("")
 
 
