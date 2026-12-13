@@ -305,10 +305,18 @@ def help_card():
     return f'<div class="card help"><h2>Need a hand choosing?</h2><p>Call <a href="tel:{PHONE_TEL}">{PHONE}</a> or email <a href="mailto:{EMAIL}">{EMAIL}</a>. We match the package to your bulletin.</p><p><a href="/contact/">Send us a message</a></p></div>'
 
 
+def relativize(path, content):
+    """Root links become relative (../), so the site works on the real domain and on the github.io/<repo>/ test address."""
+    depth = len([x for x in path.strip("/").split("/") if x])
+    prefix = "../" * depth or "./"
+    content = re.sub(r'(\s(?:href|src))="/(?!/)', lambda m: f'{m.group(1)}="{prefix}', content)
+    return content.replace("<body ", f'<body data-root="{prefix}" ', 1)
+
+
 def write(path, content, sitemap=True, priority="0.6"):
     fp = os.path.join(OUT, path.strip("/"), "index.html") if not path.endswith(".html") else os.path.join(OUT, path.strip("/"))
     os.makedirs(os.path.dirname(fp) or ".", exist_ok=True)
-    open(fp, "w").write(content)
+    open(fp, "w").write(relativize(path, content))
     WRITTEN.append(os.path.relpath(fp, OUT))
     if sitemap:
         SITEMAP.append((path, priority))

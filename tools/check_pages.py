@@ -171,7 +171,7 @@ def check(path, html):
         opps.append("no date")
     # links
     hrefs = [a.get("href", "") for a in body.find_all("a")]
-    internal = [h for h in hrefs if h.startswith("/") or h.startswith(SITE)]
+    internal = [h for h in hrefs if h.startswith("/") or h.startswith(SITE) or h.startswith("./") or h.startswith("../")]
     outbound = [h for h in hrefs if h.startswith("http") and not h.startswith(SITE) and "1examprep.com" not in h]
     if len(set(internal)) < 3:
         opps.append("fewer than 3 internal links")

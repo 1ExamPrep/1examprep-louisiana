@@ -8,6 +8,8 @@
   var esc = function (s) { return String(s).replace(/[&<>"']/g, function (c) { return {"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]; }); };
   var norm = function (s) { return String(s).normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase(); };
   var CART = "https://1examprep.com/cart/";
+  var ROOT = d.body.dataset.root || "/";
+  var rel = function (u) { return u && u.charAt(0) === "/" && u.charAt(1) !== "/" ? ROOT + u.slice(1) : u; };
 
   /* ---------- shelf: kept in this browser, checked out as one cart link ---------- */
   var shelf = [];
@@ -19,12 +21,12 @@
     n.textContent = shelf.length;
     var ul = $("shelfItems"), msg = $("shelfMsg"), co = $("checkout");
     ul.innerHTML = shelf.map(function (x, i) {
-      return '<li><span class="th" style="width:22px;height:30px;border-radius:2px 3px 3px 2px;flex:none;background:' + esc(x.c || "#1f3a5f") + '"></span><a href="' + esc(x.u) + '">' + esc(x.t) + '</a><b>' + fmtP(x.p) + '</b><button type="button" data-i="' + i + '" aria-label="Remove">&times;</button></li>';
+      return '<li><span class="th" style="width:22px;height:30px;border-radius:2px 3px 3px 2px;flex:none;background:' + esc(x.c || "#1f3a5f") + '"></span><a href="' + esc(rel(x.u)) + '">' + esc(x.t) + '</a><b>' + fmtP(x.p) + '</b><button type="button" data-i="' + i + '" aria-label="Remove">&times;</button></li>';
     }).join("");
     var tot = shelf.reduce(function (s, x) { return s + Number(x.p); }, 0);
     msg.textContent = shelf.length ? shelf.length + " item" + (shelf.length > 1 ? "s" : "") + " · " + fmtP(tot) : "Your shelf is empty. Add a package and check out here.";
     co.href = shelf.length ? CART + shelf.map(function (x) { return x.v + ":1"; }).join(",") : "https://1examprep.com/cart";
-    co.textContent = shelf.length ? "Check out all " + shelf.length : "Go to cart";
+    co.textContent = shelf.length ? "Check out (" + shelf.length + (shelf.length > 1 ? " items)" : " item)") : "Go to cart";
     d.querySelectorAll("[data-add]").forEach(function (b) { var on = onShelf(b.dataset.v); b.classList.toggle("done", on); b.textContent = on ? "On your shelf ✓" : "Add to shelf"; });
   }
   function addShelf(item, fromEl) {
@@ -112,7 +114,7 @@
   var phase = 0, phaseV = 0, layout = RM ? "grid" : "orbit", focus = -1, hover = -1, drag = null, spin = null, filterCat = null, filterQ = "", t0 = performance.now();
   var books = [].slice.call(d.querySelectorAll("#books li")).map(function (li, i) {
     var c = li.dataset.c.split(","), a = li.querySelector("a");
-    var b = {i: i, title: a.textContent, url: a.getAttribute("href"), note: li.querySelector("span").textContent, v: li.dataset.v, price: li.dataset.price, cat: li.dataset.cat, fmt: li.dataset.fmt, exam: li.dataset.exam, ship: li.dataset.ship,
+    var b = {i: i, title: a.textContent, url: a.getAttribute("href").replace(/^(\.\.\/)+|^\.\//, "/"), note: li.querySelector("span").textContent, v: li.dataset.v, price: li.dataset.price, cat: li.dataset.cat, fmt: li.dataset.fmt, exam: li.dataset.exam, ship: li.dataset.ship,
       cover: c[0], spine: c[1], endp: c[2], fg: c[3], acc: c[4], tilt: TILT[i % 12], seed: Math.sin(i * 91.7) * .5 + .5, p: {}, v_: {}, tg: {}, active: true, released: RM, openT: 0};
     KEYS.forEach(function (k) { b.p[k] = 0; b.v_[k] = 0; b.tg[k] = 0; }); b.p.s = .15;
     return b;
@@ -207,7 +209,7 @@
     focus = i; var b = books[i]; $("tip").classList.remove("on"); d.body.classList.add("focus", "lock"); hover = -1; b.openT = 0;
     $("pK").textContent = b.cat + " · " + b.exam; $("pT").textContent = b.title; $("pB").textContent = "For the Louisiana " + b.exam + " exam";
     $("pF").textContent = b.fmt; $("pP").textContent = fmtP(b.price); $("pS").textContent = b.ship; $("pN").textContent = b.note;
-    $("pBuy").href = CART + b.v + ":1"; $("pBuy").textContent = "Buy now · " + fmtP(b.price); $("pMore").href = b.url;
+    $("pBuy").href = CART + b.v + ":1"; $("pBuy").textContent = "Buy now · " + fmtP(b.price); $("pMore").href = rel(b.url);
     var add = $("pAdd"); add.dataset.v = b.v; add.dataset.t = b.title; add.dataset.p = b.price; add.dataset.c = b.cover; add.dataset.u = b.url; renderShelf();
     clearTimeout(b._ot); b._ot = setTimeout(function () { if (focus === i) b.openT = .92; }, 650);
   }
@@ -230,8 +232,8 @@
     filterQ = q.value; applyFilter(); var qq = q.value.trim(); if (!qq) { res.classList.remove("on"); return; }
     var hb = books.filter(function (b) { return b.active; }), hl2 = LIC.filter(function (l) { return norm(l[0]).indexOf(norm(qq)) >= 0; }).slice(0, 6); sel = 0;
     var html = hb.map(function (b) { return '<button type="button" data-i="' + b.i + '"><span class="th" style="background:' + b.cover + '"></span><span>' + hl(b.exam, qq) + "<small>" + esc(b.fmt) + " · " + fmtP(b.price) + "</small></span></button>"; }).join("") +
-      hl2.map(function (l) { return '<a href="' + esc(l[1]) + '"><span class="th" style="background:' + esc(l[2]) + '"></span><span>' + hl(l[0], qq) + "<small>License page · " + esc(l[3]) + "</small></span></a>"; }).join("");
-    res.innerHTML = html || '<div class="empty">No match for “' + esc(qq) + '”. <a href="/licenses/">Browse all licenses</a></div>';
+      hl2.map(function (l) { return '<a href="' + esc(rel(l[1])) + '"><span class="th" style="background:' + esc(l[2]) + '"></span><span>' + hl(l[0], qq) + "<small>License page · " + esc(l[3]) + "</small></span></a>"; }).join("");
+    res.innerHTML = html || '<div class="empty">No match for “' + esc(qq) + '”. <a href="' + rel("/licenses/") + '">Browse all licenses</a></div>';
     var first = res.querySelector("a,button"); if (first) first.classList.add("sel"); res.classList.add("on");
   }
   q.addEventListener("input", doSearch);
