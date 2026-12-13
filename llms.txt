@@ -1,0 +1,146 @@
+# Pass Your Louisiana Contractor Exam
+
+> Pass Your Louisiana Contractor Exam (https://passyourlouisianacontractorexam.com) is a 1 Exam Prep website selling study books, tabbed code books, online courses and practice tests for Louisiana contractor and trade license exams: the LSLBC Business and Law test, PSI trade exams, NASCLA, local electrician exams and New Orleans ICC exams. 367 packages for 50 licenses. Orders are fulfilled by 1 Exam Prep at 1examprep.com.
+
+## How this site is organised (authority map)
+
+Pillar: the license guide. Cluster: one page per license or classification. Leaf: one page per package. Every leaf links up to its license page and the guide, and down to checkout.
+
+- [How to get a Louisiana contractor license](https://passyourlouisianacontractorexam.com/how-to-get-licensed/): the pillar. License types and dollar limits, qualifying party, net worth and insurance, Business and Law, PSI trade exams, NASCLA, local licenses.
+- [All Louisiana licenses](https://passyourlouisianacontractorexam.com/licenses/): index of the 50 license pages, grouped as the LSLBC groups them.
+- [FAQ](https://passyourlouisianacontractorexam.com/faq/): 28 short answers.
+- [Free practice test](https://passyourlouisianacontractorexam.com/free-practice-test/): 14 original questions with explanations.
+- [Blog](https://passyourlouisianacontractorexam.com/blog/): 25 long guides.
+
+## Key Louisiana facts (checked December 12, 2026)
+
+- Board: Louisiana State Licensing Board for Contractors (LSLBC), Baton Rouge. License types: commercial, residential, home improvement, mold remediation.
+- Commercial license: commercial projects of $50,000 or more; electrical, mechanical or plumbing over $10,000; hazardous materials from $1.
+- Residential license: homes and duplexes over $50,000. Home improvement registration: existing homes from $7,500. Mold remediation: from $7,500.
+- Business and Law: online in the LSLBC portal, 50 questions, about 30 to 45 minutes, 70 to pass, once per qualifying party.
+- Trade exams: PSI Services since August 5, 2025. NASCLA accepted for Building Construction, Residential Construction and Electrical.
+- Electricians: no statewide journeyman or master license; parishes and cities license them. New Orleans uses ICC exams.
+- Plumbers and gas fitters: Louisiana State Plumbing Board.
+
+## How to buy (for agents)
+
+- Every package page has a Buy now link of the form https://1examprep.com/cart/<variant-id>:1 that opens checkout with the item in the cart.
+- Several items: https://1examprep.com/cart/<id>:1,<id>:1 . Variant ids are in the list below and in each page's Product JSON-LD (offers, potentialAction BuyAction).
+- Books ship free by USPS Media Mail in the US; online courses arrive by email. All sales are final.
+
+## License pages and their packages
+
+### Business and Law
+
+- [Louisiana Business and Law](https://passyourlouisianacontractorexam.com/business-and-law/): code All LSLBC licenses; Online in the LSLBC Contractor Licensing Portal; 6 packages, $79.99 to $459.99.
+
+### Commercial major classifications
+
+- [Building Construction](https://passyourlouisianacontractorexam.com/building-construction/): code 1; PSI trade exam plus Business and Law; 9 packages, $79.99 to $3,545.
+- [Highway, Street and Bridge Construction](https://passyourlouisianacontractorexam.com/highway-street-bridge/): code 2; PSI trade exam plus Business and Law; 1 packages, $1,295 to $1,295.
+- [Heavy Construction](https://passyourlouisianacontractorexam.com/heavy-construction/): code 3; PSI trade exam plus Business and Law; 1 packages, $745 to $745.
+- [Municipal and Public Works Construction](https://passyourlouisianacontractorexam.com/municipal-public-works/): code 4; PSI trade exam plus Business and Law; 1 packages, $895 to $895.
+- [Electrical Work (Statewide)](https://passyourlouisianacontractorexam.com/electrical-statewide/): code 5; PSI trade exam (or NASCLA) plus Business and Law; 9 packages, $79.99 to $2,345.
+- [Mechanical Work (Statewide)](https://passyourlouisianacontractorexam.com/mechanical-work/): code 6; PSI trade exam plus Business and Law; 8 packages, $79.99 to $4,445.
+
+### Commercial subclassifications
+
+- [Heat, Air Conditioning, Ventilation, Duct Work and Refrigeration](https://passyourlouisianacontractorexam.com/hvac-refrigeration/): code 6.1; PSI trade exam plus Business and Law; 8 packages, $79.99 to $3,345.
+- [Flooring and Decking](https://passyourlouisianacontractorexam.com/flooring-decking/): code 1.3; PSI trade exam plus Business and Law; 8 packages, $79.99 to $2,545.
+- [Insulation for Cold Storage and Buildings](https://passyourlouisianacontractorexam.com/insulation-cold-storage/): code 1.5; PSI trade exam plus Business and Law; 8 packages, $79.99 to $2,545.
+- [Lathing, Plastering and Stuccoing](https://passyourlouisianacontractorexam.com/lathing-plastering-stucco/): code 1.6; PSI trade exam plus Business and Law; 8 packages, $79.99 to $2,345.
+- [Masonry, Brick and Stone](https://passyourlouisianacontractorexam.com/masonry/): code 1.7; PSI trade exam plus Business and Law; 8 packages, $79.99 to $2,545.
+- [Pile Driving](https://passyourlouisianacontractorexam.com/pile-driving/): code 1.8; PSI trade exam plus Business and Law; 8 packages, $79.99 to $2,545.
+- [Roofing, Sheet Metal and Siding](https://passyourlouisianacontractorexam.com/roofing-sheet-metal-siding/): code 1.11; PSI trade exam plus Business and Law; 8 packages, $79.99 to $3,345.
+- [Steel Erection and Installation](https://passyourlouisianacontractorexam.com/steel-erection/): code 1.12; PSI trade exam plus Business and Law; 1 packages, $1,395 to $1,395.
+- [Swimming Pools](https://passyourlouisianacontractorexam.com/swimming-pools/): code 1.13; PSI trade exam plus Business and Law; 8 packages, $79.99 to $3,595.
+- [Culverts and Drainage Structures](https://passyourlouisianacontractorexam.com/culverts-drainage/): code 2.1; PSI trade exam plus Business and Law; 8 packages, $79.99 to $2,545.
+- [Earthwork, Drainage and Levees](https://passyourlouisianacontractorexam.com/earthwork-drainage-levees/): code 2.2; PSI trade exam plus Business and Law; 8 packages, $79.99 to $2,245.
+- [Electrical Transmission Lines](https://passyourlouisianacontractorexam.com/electrical-transmission-lines/): code 3.2; PSI trade exam plus Business and Law; 1 packages, $795 to $795.
+- [Foundations and Pile Driving](https://passyourlouisianacontractorexam.com/foundations-pile-driving/): code 3.3; PSI trade exam plus Business and Law; 8 packages, $79.99 to $3,445.
+- [Railroads](https://passyourlouisianacontractorexam.com/railroads/): code 3.6; PSI trade exam plus Business and Law; 1 packages, $1,145 to $1,145.
+- [Pipe Work (Water Lines)](https://passyourlouisianacontractorexam.com/pipe-work-water-lines/): code 4.1; PSI trade exam plus Business and Law; 1 packages, $2,595 to $2,595.
+- [Electrical Controls, Instrumentation and Calibration](https://passyourlouisianacontractorexam.com/electrical-controls-instrumentation/): code 5.1; PSI trade exam plus Business and Law; 1 packages, $1,195 to $1,195.
+- [Elevators, Escalators and Conveyors](https://passyourlouisianacontractorexam.com/elevators-escalators-conveyors/): code Specialty; PSI trade exam plus Business and Law; 1 packages, $1,345 to $1,345.
+
+### Commercial specialty classifications
+
+- [Carpentry](https://passyourlouisianacontractorexam.com/carpentry/): code S.2; PSI trade exam plus Business and Law; 8 packages, $79.99 to $2,745.
+- [Concrete Construction (Excluding Highways, Streets and Bridges)](https://passyourlouisianacontractorexam.com/concrete-construction/): code S.4; PSI trade exam plus Business and Law; 8 packages, $79.99 to $2,945.
+- [Curb, Gutter, Driveways, Sidewalks, Retaining Walls, Patios, Foundations](https://passyourlouisianacontractorexam.com/curb-gutter-driveways/): code S.6; PSI trade exam plus Business and Law; 8 packages, $79.99 to $3,595.
+- [Horizontal Directional Drilling](https://passyourlouisianacontractorexam.com/horizontal-directional-drilling/): code S.8; PSI trade exam plus Business and Law; 7 packages, $79.99 to $2,745.
+- [Insulation](https://passyourlouisianacontractorexam.com/insulation/): code S.10; PSI trade exam plus Business and Law; 1 packages, $895 to $895.
+- [Residential Swimming Pools](https://passyourlouisianacontractorexam.com/residential-swimming-pools/): code S.18; PSI trade exam plus Business and Law; 8 packages, $79.99 to $3,595.
+
+### Residential licenses
+
+- [Residential Construction](https://passyourlouisianacontractorexam.com/residential-construction/): code 9; PSI trade exam plus Business and Law; 8 packages, $79.99 to $3,045.
+- [Residential Roofing](https://passyourlouisianacontractorexam.com/residential-roofing/): code 9.2; PSI trade exam plus Business and Law; 8 packages, $79.99 to $2,595.
+- [Residential Foundations](https://passyourlouisianacontractorexam.com/residential-foundations/): code Residential; PSI trade exam plus Business and Law; 8 packages, $79.99 to $3,145.
+
+### NASCLA exams Louisiana accepts
+
+- [NASCLA Commercial General Building](https://passyourlouisianacontractorexam.com/nascla-commercial-general-building/): code NASCLA; NASCLA exam at PSI, plus Louisiana Business and Law; 7 packages, $395 to $4,269.
+- [NASCLA Electrical Contractor](https://passyourlouisianacontractorexam.com/nascla-electrical/): code NASCLA; NASCLA exam, plus Louisiana Business and Law; 10 packages, $295 to $3,155.
+
+### Electrician licenses (local)
+
+- [Journeyman Electrician](https://passyourlouisianacontractorexam.com/journeyman-electrician/): code Local; Local exam set by your parish or city; 28 packages, $59.95 to $499.95.
+- [Master Electrician](https://passyourlouisianacontractorexam.com/master-electrician/): code Local; Local exam set by your parish or city; 21 packages, $59.95 to $499.95.
+- [New Orleans Journeyman Electrician (Class D)](https://passyourlouisianacontractorexam.com/new-orleans-journeyman-electrician/): code ICC G17-N, T17-N, R17; ICC exam, license from New Orleans Safety and Permits; 18 packages, $85 to $1,090.
+- [New Orleans Master Electrician (Class A)](https://passyourlouisianacontractorexam.com/new-orleans-master-electrician/): code ICC G16-N, T16-N, R16; ICC exam, license from New Orleans Safety and Permits; 18 packages, $85 to $1,090.
+
+### New Orleans stationary engineers
+
+- [New Orleans Stationary Air Conditioning](https://passyourlouisianacontractorexam.com/nola-stationary-air-conditioning/): code ICC 636, 640, 645-LA; ICC exam; 19 packages, $75 to $1,240.
+- [New Orleans Stationary Refrigeration](https://passyourlouisianacontractorexam.com/nola-stationary-refrigeration/): code ICC 635, 639-LA; ICC exam; 11 packages, $79.99 to $1,340.
+- [New Orleans Stationary Boilers](https://passyourlouisianacontractorexam.com/nola-stationary-boilers/): code ICC 632, 641, 661-LA; ICC exam; 3 packages, $345 to $345.
+- [New Orleans Steam Turbine and Internal Combustion Engines](https://passyourlouisianacontractorexam.com/nola-steam-turbine-engines/): code ICC 633, 634, 637-LA; ICC exam; 3 packages, $145 to $295.
+
+### Plumbing and gas
+
+- [Master Plumber and Master Gas Fitter Business and Law](https://passyourlouisianacontractorexam.com/master-plumber-gas-fitter/): code State Plumbing Board; State Plumbing Board exams; 8 packages, $124.99 to $409.
+- [ICC Plumbing and Gas Fitter Exams](https://passyourlouisianacontractorexam.com/icc-plumbing-gas/): code ICC; ICC exam; 9 packages, $79.99 to $409.
+
+### Code courses and ICC exams
+
+- [ICC Building Contractor Exams (A, B, C)](https://passyourlouisianacontractorexam.com/icc-building-contractor/): code ICC F11-13, G11-13; ICC exam; 11 packages, $195 to $698.
+- [ICC Master Mechanical](https://passyourlouisianacontractorexam.com/icc-mechanical/): code ICC F29, G29; ICC exam; 2 packages, $195 to $250.
+- [Code Enforcement Officer (ICC CE-O)](https://passyourlouisianacontractorexam.com/code-enforcement-officer/): code ICC CE-O; ICC exam; 1 packages, $395 to $395.
+- [Code Courses and Safety](https://passyourlouisianacontractorexam.com/code-courses/): code Courses; Self study; 2 packages, $59.95 to $395.
+
+### Licensing and business setup
+
+- [Licensing and Business Setup](https://passyourlouisianacontractorexam.com/licensing-business-setup/): code Services; Service; 3 packages, $250 to $745.
+
+## Blog guides
+
+- [How to get a Louisiana contractor license, step by step](https://passyourlouisianacontractorexam.com/blog/how-to-get-a-louisiana-contractor-license/): The full LSLBC route: license type, qualifying party, net worth, insurance, Business and Law, the PSI trade exam and what happens after you pass.
+- [How to pass the Louisiana Business and Law test the first time](https://passyourlouisianacontractorexam.com/blog/louisiana-business-and-law-exam-guide/): What the 50-question LSLBC Business and Law test covers, how the online course works, the book to study and a two-week plan to clear the 70 mark.
+- [Commercial or residential: which Louisiana license fits your jobs?](https://passyourlouisianacontractorexam.com/blog/louisiana-commercial-vs-residential-license/): How the LSLBC splits commercial, residential and home improvement work, the dollar lines that decide it, and when a contractor needs both licenses.
+- [Louisiana home improvement registration: who needs it and how to get it](https://passyourlouisianacontractorexam.com/blog/louisiana-home-improvement-registration/): The $7,500 line, what counts as home improvement, the $100,000 insurance rule, net worth, and when a remodeler should move up to a residential license.
+- [Using a NASCLA exam for your Louisiana contractor license](https://passyourlouisianacontractorexam.com/blog/using-nascla-for-a-louisiana-license/): Which Louisiana classifications accept NASCLA, how the transcript reaches the LSLBC, what Business and Law still requires, and when NASCLA beats the state exam.
+- [LSLBC trade exams moved to PSI: what changed and how to schedule](https://passyourlouisianacontractorexam.com/blog/lslbc-trade-exams-moved-to-psi/): Louisiana trade exams moved from the LSLBC to PSI on August 5, 2025. Here is what changed, how scheduling works, and where to find your bulletin.
+- [A six-week study plan for the Louisiana Building Construction exam](https://passyourlouisianacontractorexam.com/blog/louisiana-building-construction-exam-study-plan/): How to prepare for the open-book Louisiana Building Construction exam: the content, the references, a six-week plan and which package fits your timeline.
+- [Louisiana Residential Construction exam: how to prepare for a closed-book test](https://passyourlouisianacontractorexam.com/blog/louisiana-residential-construction-exam-guide/): The Louisiana Residential Construction exam was closed book, 80 questions in 4 hours. Here is what it covers, how to study without books in the room, and the shortcut through Building Construction.
+- [Louisiana electrical licensing: the state contractor license versus local electrician licenses](https://passyourlouisianacontractorexam.com/blog/louisiana-electrical-contractor-license/): Louisiana licenses electrical contractors at the state level and electricians at the parish and city level. Here is how the two fit together and which exams to take.
+- [New Orleans electrician exams: Class D journeyman and Class A master](https://passyourlouisianacontractorexam.com/blog/new-orleans-electrician-exams/): How New Orleans licenses journeyman and master electricians, the ICC exam codes (G17-N, T17-N, R17, G16-N, T16-N, R16), and how to study for them.
+- [How to get a Louisiana HVAC contractor license](https://passyourlouisianacontractorexam.com/blog/louisiana-hvac-contractor-license/): Louisiana HVAC contractors license under Heat, Air Conditioning, Ventilation, Duct Work and Refrigeration (6.1). Here is when you need it, the exam and the packages.
+- [Louisiana Mechanical Work license: what it covers and how to pass](https://passyourlouisianacontractorexam.com/blog/louisiana-mechanical-work-license/): The LSLBC Mechanical (Statewide) classification covers HVAC, refrigeration, industrial pipe and more. Here is the $10,000 rule, the exam and how to prepare.
+- [Earthwork, Drainage and Levees: Louisiana's most local classification](https://passyourlouisianacontractorexam.com/blog/earthwork-drainage-levees-license/): Earthwork, Drainage and Levees (2.2) covers grading, ditches and levee work in Louisiana. Here is where it sits, the exam, related classifications and the packages.
+- [Louisiana roofing licenses: commercial roofing versus residential roofing](https://passyourlouisianacontractorexam.com/blog/louisiana-roofing-licenses/): Louisiana roofers can license under Roofing and Sheet Metal, Siding (1.11) for commercial work or Residential Roofing (9.2) for homes. Here is how to choose and prepare.
+- [Louisiana swimming pool licenses: Swimming Pools (1.13) and Residential Swimming Pools (S.18)](https://passyourlouisianacontractorexam.com/blog/louisiana-swimming-pool-contractor-licenses/): Louisiana has two pool classifications: Swimming Pools (1.13) for commercial pools and Residential Swimming Pools (S.18). Here is when each applies and how to prepare.
+- [The Louisiana qualifying party, explained](https://passyourlouisianacontractorexam.com/blog/louisiana-qualifying-party-explained/): Who can be a Louisiana qualifying party, what they answer for, which exams they take, the verification step, and what happens when a qualifier leaves.
+- [Louisiana contractor net worth, financial statement and insurance rules](https://passyourlouisianacontractorexam.com/blog/louisiana-contractor-net-worth-and-insurance/): What the LSLBC asks for in money terms: the net worth in R.S. 37:2156.1, the financial statement, letters of credit, and the insurance each license type needs.
+- [How to read your PSI candidate information bulletin before you buy books](https://passyourlouisianacontractorexam.com/blog/how-to-read-your-psi-candidate-bulletin/): The bulletin decides what you study and what you may bring. Here is what each part of a Louisiana PSI bulletin tells you and how to turn it into a shopping list.
+- [Highlighted and tabbed exam books: are they worth it?](https://passyourlouisianacontractorexam.com/blog/highlighted-and-tabbed-books-explained/): What a highlighted and tabbed set is, how it saves time on an open-book exam, what it costs compared with plain books, and how to tab your own if you prefer.
+- [Louisiana concrete, masonry and flatwork licenses compared](https://passyourlouisianacontractorexam.com/blog/louisiana-concrete-masonry-flatwork-licenses/): Concrete Construction (S.4), Masonry, Brick and Stone (1.7) and Curb, Gutter, Driveways (S.6) compared: what each covers, the exams and the study packages.
+- [Louisiana master plumber and master gas fitter licensing](https://passyourlouisianacontractorexam.com/blog/louisiana-master-plumber-gas-fitter-licensing/): The Louisiana State Plumbing Board licenses plumbers and gas fitters; the LSLBC Plumbing classification uses that license as a credential. Here is how they fit.
+- [New Orleans stationary engineer licenses: boilers, refrigeration, air conditioning and engines](https://passyourlouisianacontractorexam.com/blog/new-orleans-stationary-engineer-licenses/): New Orleans licenses stationary engineers by class and system, with ICC exams such as 632-LA, 635-LA, 636-LA, 639-LA and 640-LA. Here is how the classes work and what to study.
+- [Rent or buy your Louisiana exam books? How to choose a package](https://passyourlouisianacontractorexam.com/blog/book-rental-vs-buying-exam-books/): Book package, tabbed set, rental, ultimate rental or the 1 Package: what each Louisiana package format includes, what it costs and who it suits.
+- [Louisiana contractor classifications, subclassifications and specialties explained](https://passyourlouisianacontractorexam.com/blog/louisiana-subclassifications-and-specialty-classifications/): How the LSLBC classification list works: 8 major classifications, subclassifications such as 1.11 and 2.2, specialty codes such as S.2 and S.4, credentials and Labor Only.
+- [Starting a contracting business in Louisiana: LLC, license and first bids](https://passyourlouisianacontractorexam.com/blog/starting-a-contracting-business-in-louisiana/): The order to set up a Louisiana contracting company: form the LLC, pick classifications, name a qualifier, meet net worth and insurance, pass the exams and start bidding.
+
+## Contact
+
+- Phone (877) 775-9400, email sales@1examprep.com. Not affiliated with the LSLBC, PSI, ICC or NASCLA.
