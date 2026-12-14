@@ -313,6 +313,20 @@ def relativize(path, content):
     return content.replace("<body ", f'<body data-root="{prefix}" ', 1)
 
 
+def heading_ids(content):
+    """Every H2 and H3 gets a unique id (footer and sidebar titles included), so AI and deep links can target any section."""
+    used = set(re.findall(r'\bid="([^"]+)"', content))
+
+    def add(m):
+        base = slugify(re.sub(r"<[^>]+>", "", m.group(3)), 50) or "section"
+        hid, n = base, 2
+        while hid in used:
+            hid, n = f"{base}-{n}", n + 1
+        used.add(hid)
+        return f'<h{m.group(1)} id="{hid}"{m.group(2)}>{m.group(3)}</h{m.group(1)}>'
+    return re.sub(r'<h([23])((?:\s(?!id=)[^>]*)?)>(.*?)</h\1>', add, content, flags=re.S)
+
+
 def write(path, content, sitemap=True, priority="0.6"):
     fp = os.path.join(OUT, path.strip("/"), "index.html") if not path.endswith(".html") else os.path.join(OUT, path.strip("/"))
     os.makedirs(os.path.dirname(fp) or ".", exist_ok=True)
@@ -321,7 +335,7 @@ def write(path, content, sitemap=True, priority="0.6"):
         k = sum(map(ord, path)) % max(1, len(feat))
         pick = (feat[k:] + feat[:k])[:3]
         content = re.sub(r'(<div class="phead"><div>.*?</div></div>)(</div>)?(<div class="layout">)', lambda m: m.group(1) + fan(pick) + (m.group(2) or "") + m.group(3), content, count=1, flags=re.S)
-    open(fp, "w").write(relativize(path, content))
+    open(fp, "w").write(relativize(path, heading_ids(content)))
     WRITTEN.append(os.path.relpath(fp, OUT))
     if sitemap:
         SITEMAP.append((path, priority))
@@ -713,7 +727,7 @@ def licenses_page():
         lab, bg = GROUPS[g][0], GROUPS[g][1]
         lis = "".join(f'<li><a href="{cls_url(c)}">{thumb(c)}<b>{e(C[c]["name"])}</b> <span>{e(C[c]["code"])} · from {money(price_range(by_class[c])[0])}</span></a></li>' for c in cs)
         intro = license_sentence(cs[0])
-        secs += f'<section class="lgroup" id="{g}">{h2(lab, g)}<p>{intro}</p><ul>{lis}</ul></section>'
+        secs += f'<section class="lgroup" id="{g}">{h2(lab, g + "-list")}<p>{intro}</p><ul>{lis}</ul></section>'
     n = len(CLASS_LIST)
     lead = (f"This index lists all {n} Louisiana licenses and classifications we carry exam prep for, grouped the way the LSLBC and local boards group them. "
             f"Each page has the exam facts, the license steps and every package, {len(products)} in all, with prices and Buy now links.")
