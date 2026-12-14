@@ -107,9 +107,9 @@ for p in raw:
     one = p["title"].lower().startswith("the 1 package")
     base = slugify(p["title"].replace("The 1 Package: All-Inclusive", "1 Package")) if one else slugify(re.split(r":\s", p["title"])[0])
     slug, n = base, 2
-    while (c, slug) in used:
+    while slug in used:
         slug, n = f"{base}-{n}", n + 1
-    used.add((c, slug))
+    used.add(slug)
     img = ((p.get("featuredMedia") or {}).get("preview") or {}).get("image") or {}
     yr = code_year(p["title"])
     nice = re.split(r":\s", p["title"])[0].strip()
@@ -120,7 +120,7 @@ for p in raw:
                 ship=tdeliv == "ship", price=price, variant=str(v["legacyResourceId"]), sku=v.get("sku") or str(v["legacyResourceId"]),
                 img=img.get("url"), alt=(img.get("altText") or nice).strip().replace("Lousiana", "Louisiana"), raw_desc=p.get("description") or "",
                 handle=p["handle"], year=yr, ptype_raw=p.get("productType") or "")
-    item["url"] = f"/{c}/{slug}/"
+    item["url"] = f"/products/{slug}/"
     item["cart"] = f"https://1examprep.com/cart/{item['variant']}:1"
     item["old"] = bool(re.search(r"electric", p["title"], re.I) and yr and yr < 2023)
     products.append(item)
@@ -133,7 +133,7 @@ print(f"{len(products)} products in {len(CLASS_LIST)} license pages")
 
 
 def cls_url(c):
-    return f"/{c}/"
+    return f"/collections/{c}/"
 
 
 def gcol(c):
@@ -327,6 +327,14 @@ def heading_ids(content):
     return re.sub(r'<h([23])((?:\s(?!id=)[^>]*)?)>(.*?)</h\1>', add, content, flags=re.S)
 
 
+CLASS_LINK = re.compile(r'href="/(' + "|".join(map(re.escape, C)) + r')/(#[^"]*)?"')
+
+
+def collection_links(content):
+    """Hand-written links such as /building-construction/ (blog posts, guide copy) point at /collections/<license>/."""
+    return CLASS_LINK.sub(lambda m: f'href="/collections/{m.group(1)}/{m.group(2) or ""}"', content)
+
+
 def write(path, content, sitemap=True, priority="0.6"):
     fp = os.path.join(OUT, path.strip("/"), "index.html") if not path.endswith(".html") else os.path.join(OUT, path.strip("/"))
     os.makedirs(os.path.dirname(fp) or ".", exist_ok=True)
@@ -335,7 +343,7 @@ def write(path, content, sitemap=True, priority="0.6"):
         k = sum(map(ord, path)) % max(1, len(feat))
         pick = (feat[k:] + feat[:k])[:3]
         content = re.sub(r'(<div class="phead"><div>.*?</div></div>)(</div>)?(<div class="layout">)', lambda m: m.group(1) + fan(pick) + (m.group(2) or "") + m.group(3), content, count=1, flags=re.S)
-    open(fp, "w").write(relativize(path, heading_ids(content)))
+    open(fp, "w").write(relativize(path, heading_ids(collection_links(content))))
     WRITTEN.append(os.path.relpath(fp, OUT))
     if sitemap:
         SITEMAP.append((path, priority))
@@ -709,6 +717,14 @@ def product_page(p):
     prod["offers"][0]["url"] = url
     prod["potentialAction"] = {"@type": "BuyAction", "target": p["cart"], "name": "Buy now at 1examprep.com"}
     ld = [prod, webpage_ld(p["nice"], path, desc, "ItemPage", {"@id": url + "#product"}), faq_ld(faq), crumbs_ld(bc, path)]
+    if p["tkey"] in ("course", "live", "questions"):
+        ld.insert(1, {"@context": "https://schema.org", "@type": "Course", "@id": url + "#course", "name": p["nice"], "url": url,
+                      "description": desc, "inLanguage": "en-US", "educationalLevel": "Professional licensing",
+                      "about": f"Louisiana {d['name']} exam", "teaches": f"Preparation for the Louisiana {d['name']} exam",
+                      "provider": {"@type": "Organization", "name": "1 Exam Prep", "url": "https://1examprep.com"},
+                      "offers": [{"@type": "Offer", "category": "Paid", "price": f"{p['price']:.2f}", "priceCurrency": "USD", "url": url, "availability": "https://schema.org/InStock"}],
+                      "hasCourseInstance": [{"@type": "CourseInstance", "courseMode": "Blended" if p["tkey"] == "live" else "Online",
+                                             "location": {"@type": "VirtualLocation", "url": url}}]})
     page = (head(title, desc, path, ld, ogtype="product") + body_open() + header("/licenses/") + crumbs(bc) +
             f'<div class="wrap"><div class="phead"><div><div class="kicker">{e(p["tlabel"])} · {e(short)}</div><h1>{e(p["nice"])}</h1>'
             f'<div class="meta-line">{money(p["price"])} · <time datetime="{UPDATED}">Updated {UPDATED_TEXT}</time></div></div>{fan([p], "fan one") or cover(c)}</div>'

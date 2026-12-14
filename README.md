@@ -30,7 +30,7 @@ brand/DESIGN.md          the design system
 
 ## How a visitor or an AI agent gets to checkout
 
-Home or blog post -> license page `/<license>/` -> package page `/<license>/<package>/` -> Buy now `https://1examprep.com/cart/<variant-id>:1`.
+Home or blog post -> license page `/collections/<license>/` -> package page `/products/<package>/` -> Buy now `https://1examprep.com/cart/<variant-id>:1`.
 The shelf on every page collects several packages into one cart link (`/cart/<id>:1,<id>:1`). Product JSON-LD carries a `BuyAction` with the cart link; `agents.md` lists every package with its cart link; `llms.txt` maps pillar -> licenses -> packages.
 
 ## Updating
