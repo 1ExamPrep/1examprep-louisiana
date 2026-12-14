@@ -117,7 +117,7 @@ for p in raw:
     if one:
         nice = "The 1 Package: " + re.sub(r"^The 1 Package: All-Inclusive (Louisiana )?", "", p["title"]).replace(" Contractor Exam, Licensing & Business Setup Solution", "").replace(" Licensing & Business Setup", "").strip() + ", exam, license and business setup"
     item = dict(title=p["title"].strip(), nice=nice, cls=c, slug=slug, tkey=tkey, tlabel=tlabel, torder=torder, twhat=twhat,
-                ship=tdeliv == "ship", price=price, variant=str(v["legacyResourceId"]), sku=v.get("sku") or str(v["legacyResourceId"]),
+                ship=tdeliv == "ship", price=price, compare=float(v.get("compareAtPrice") or 0), variant=str(v["legacyResourceId"]), sku=v.get("sku") or str(v["legacyResourceId"]),
                 img=img.get("url"), alt=(img.get("altText") or nice).strip().replace("Lousiana", "Louisiana"), raw_desc=p.get("description") or "",
                 handle=p["handle"], year=yr, ptype_raw=p.get("productType") or "")
     item["url"] = f"/products/{slug}/"
@@ -408,6 +408,41 @@ def posts_for(c, n=3):
     return (own + rest)[:n]
 
 
+def price_html(p, cls="pr"):
+    """Real price, with the store's compare-at price struck through when Shopify has one above it."""
+    was = f'<s class="was">{money(p["compare"])}</s> ' if p.get("compare", 0) > p["price"] else ""
+    return f'<span class="{cls}">{was}<b>{money(p["price"])}</b></span>'
+
+
+HERO_TYPES = ["questions", "course", "books", "tabbed", "guide", "cards", "live", "rental", "ultimate", "one", "service", "other"]
+
+
+def hero_tiles(items):
+    """Up to four price tiles for a license hero: the cheapest current package in each of the main formats."""
+    best = {}
+    for x in items:
+        if x["old"]:
+            continue
+        if x["tkey"] not in best or x["price"] < best[x["tkey"]]["price"]:
+            best[x["tkey"]] = x
+    tiles = [best[t] for t in HERO_TYPES if t in best][:4]
+    out = ""
+    for x in tiles:
+        was = f'<s>{money(x["compare"])}</s>' if x.get("compare", 0) > x["price"] else ""
+        out += (f'<a class="tile" href="{x["url"]}"><span class="tp">{was}<b>{money(x["price"])}</b></span>'
+                f'<span class="tl">{e(x["tlabel"])}</span></a>')
+    return f'<div class="tiles">{out}</div>'
+
+
+def hero_art(c):
+    ims = class_imgs(c, 3)
+    if not ims:
+        return cover(c)
+    main_i = ims[0]
+    back = "".join(f'<img class="lh-b{i}" src="{e(x["img"])}&width=420" alt="{e(x["alt"])}" width="210" height="210" loading="lazy">' for i, x in enumerate(ims[1:3], 1))
+    return f'<figure class="lh-photo">{back}<img class="lh-main" src="{e(main_i["img"])}&width=900" alt="{e(main_i["alt"])}" width="440" height="440"><figcaption>{e(main_i["tlabel"])} · {money(main_i["price"])}</figcaption></figure>'
+
+
 def post_imgs(post, n=3):
     out = []
     for c in post.get("classes", []):
@@ -429,7 +464,7 @@ def pcard(p):
     add = f'<button class="btn sm ghost" type="button" data-add data-v="{p["variant"]}" data-t="{e(p["nice"])}" data-p="{p["price"]:.2f}" data-c="{bg}" data-u="{p["url"]}">Add to shelf</button>'
     old = ' <span class="ty">older code edition</span>' if p["old"] else ""
     return (f'<li class="pcard" data-type="{p["tkey"]}"><div class="im">{img}</div><span class="ty">{e(p["tlabel"])}</span>'
-            f'<a class="t" href="{p["url"]}">{e(p["nice"])}</a>{old}<div class="row"><span class="pr">{money(p["price"])}</span>'
+            f'<a class="t" href="{p["url"]}">{e(p["nice"])}</a>{old}<div class="row">{price_html(p)}'
             f'<a class="btn sm" href="{p["cart"]}">Buy now</a></div>{add}</li>')
 
 
@@ -668,7 +703,7 @@ def class_page(c):
     gp = posts_for(c, 3)
     guides = (f'<section>{h2(f"Which guides cover the {short} exam?")}<p>Longer guides from the blog that explain the {e(short)} exam, the license steps and how to study. '
               f'Each one links back here and to the packages it recommends.</p><ul class="posts">' + "".join(post_li(x, "g-" + x["slug"][:40]) for x in gp) + "</ul></section>") if gp else ""
-    main = (f'<main id="content"><section><p class="lead">{lead}</p>{takeaways(tk)}</section>{cov}{how}{exam_section(c)}{cmp}{listing}{guides}'
+    main = (f'<main id="content"><section>{takeaways(tk)}</section>{cov}{how}{exam_section(c)}{cmp}{listing}{guides}'
             f'{faq_html(faq, f"What do people ask about {short}?")}{related}{sources_html(srcs)}</main>')
     facts_rows = [("Code", d["code"]), ("License", d["lic"]), ("Tested by", d["test"]), ("Packages", str(len(items))), ("Price range", f"{money(lo)} to {money(hi)}")]
     side = ('<aside class="side"><div class="card"><h3 class="ct">At a glance</h3><dl class="facts">' + "".join(f"<div><dt>{e(k)}</dt><dd>{e(v)}</dd></div>" for k, v in facts_rows) +
@@ -682,9 +717,11 @@ def class_page(c):
     ld = [dict(webpage_ld(h1t, path, desc, "CollectionPage", about), mainEntity={"@id": SITE + path + "#list"}),
           dict(itemlist_ld(items, path, f"{name} study packages"), **{"@id": SITE + path + "#list"}), faq_ld(faq), crumbs_ld(bc, path)]
     page = (head(title, desc, path, ld) + body_open() + header("/licenses/") + crumbs(bc) +
-            f'<div class="wrap"><div class="phead"><div><div class="kicker">{e(GROUPS[g][0])} · {e(d["code"])}</div><h1>{e(h1t)}</h1>'
-            f'<div class="meta-line">{len(items)} packages · {money(lo)} to {money(hi)} · <time datetime="{UPDATED}">Updated {UPDATED_TEXT}</time></div></div>{fan(class_imgs(c)) or cover(c)}</div>'
-            f'<div class="layout">{main}{side}</div></div>' + footer())
+            f'<section class="lhero"><div class="wrap lhero-in"><div class="lh-copy"><div class="kicker">{e(GROUPS[g][0])} · {e(d["code"])}</div><h1>{e(h1t)}</h1>'
+            f'<p class="lead">{lead}</p>{hero_tiles(items)}'
+            f'<div class="lh-cta"><a class="btn cta2" href="#packages">View all {len(items)} packages</a><span class="meta-line">Books ship free · <time datetime="{UPDATED}">Updated {UPDATED_TEXT}</time></span></div></div>'
+            f'<div class="lh-art">{hero_art(c)}</div></div></section>'
+            f'<div class="wrap"><div class="layout">{main}{side}</div></div>' + footer())
     write(path, page, priority="0.8")
 
 
@@ -738,7 +775,7 @@ def product_page(p):
             f'{faq_html(faq, "What do buyers ask about this package?")}{sources_html([("the 1 Exam Prep refund policy", schemakit.RETURN_POLICY_URL), ("the LSLBC exams and classifications list", LSLBC_CLASSES)])}</main>')
     bg = gcol(c)[1]
     img = f'<img src="{e(p["img"])}&width=640" alt="{e(p["alt"])}" width="280" height="280" style="width:100%;height:auto;border-radius:14px;background:#ece7dc">' if p["img"] else ""
-    side = (f'<aside class="side"><div class="card buy">{img}<div class="price">{money(p["price"])}</div><dl class="facts"><div><dt>Format</dt><dd>{e(p["tlabel"])}</dd></div>'
+    side = (f'<aside class="side"><div class="card buy">{img}<div class="price">{price_html(p, "pp")}</div><dl class="facts"><div><dt>Format</dt><dd>{e(p["tlabel"])}</dd></div>'
             f'<div><dt>Delivery</dt><dd>{"Free Media Mail" if p["ship"] else "Email"}</dd></div><div><dt>License</dt><dd><a href="{cls_url(c)}">{e(short)}</a></dd></div></dl>'
             f'<a class="btn" href="{p["cart"]}">Buy now · {money(p["price"])}</a>'
             f'<button class="btn ghost" type="button" data-add data-v="{p["variant"]}" data-t="{e(p["nice"])}" data-p="{p["price"]:.2f}" data-c="{bg}" data-u="{path}">Add to shelf</button></div>{route_card()}{help_card()}</aside>')

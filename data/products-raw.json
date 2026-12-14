@@ -20,6 +20,7 @@
 {
 "legacyResourceId": "45807038660665",
 "price": "195.00",
+"compareAtPrice": "295.00",
 "sku": "OEP-038660665"
 }
 ]
@@ -47,6 +48,7 @@
 {
 "legacyResourceId": "18797677117497",
 "price": "59.95",
+"compareAtPrice": "66.95",
 "sku": "2293500-A"
 }
 ]
@@ -81,6 +83,7 @@
 {
 "legacyResourceId": "45899863719993",
 "price": "59.95",
+"compareAtPrice": "70.00",
 "sku": "OEP-863719993"
 }
 ]
@@ -115,6 +118,7 @@
 {
 "legacyResourceId": "45899903959097",
 "price": "59.95",
+"compareAtPrice": "70.00",
 "sku": "OEP-903959097"
 }
 ]
@@ -149,6 +153,7 @@
 {
 "legacyResourceId": "45905795579961",
 "price": "59.95",
+"compareAtPrice": "70.00",
 "sku": "OEP-795579961"
 }
 ]
@@ -183,6 +188,7 @@
 {
 "legacyResourceId": "45908964409401",
 "price": "59.95",
+"compareAtPrice": "70.00",
 "sku": "OEP-964409401"
 }
 ]
@@ -217,6 +223,7 @@
 {
 "legacyResourceId": "51442124226617",
 "price": "75.00",
+"compareAtPrice": "125.00",
 "sku": "OEPFC-12225639"
 }
 ]
@@ -251,6 +258,7 @@
 {
 "legacyResourceId": "51442125439033",
 "price": "75.00",
+"compareAtPrice": "125.00",
 "sku": "OEPFC-12225646"
 }
 ]
@@ -285,6 +293,7 @@
 {
 "legacyResourceId": "18797394198585",
 "price": "79.99",
+"compareAtPrice": "99.00",
 "sku": "513727-A"
 }
 ]
@@ -319,6 +328,7 @@
 {
 "legacyResourceId": "18815500517433",
 "price": "79.99",
+"compareAtPrice": "129.99",
 "sku": "807591-A"
 }
 ]
@@ -353,6 +363,7 @@
 {
 "legacyResourceId": "45872978133049",
 "price": "79.99",
+"compareAtPrice": "129.99",
 "sku": "OEP-978133049"
 }
 ]
@@ -387,6 +398,7 @@
 {
 "legacyResourceId": "45872978788409",
 "price": "79.99",
+"compareAtPrice": "129.99",
 "sku": "OEP-978788409"
 }
 ]
@@ -421,6 +433,7 @@
 {
 "legacyResourceId": "45872979247161",
 "price": "79.99",
+"compareAtPrice": "129.99",
 "sku": "OEP-979247161"
 }
 ]
@@ -455,6 +468,7 @@
 {
 "legacyResourceId": "45872980852793",
 "price": "79.99",
+"compareAtPrice": "129.99",
 "sku": "OEP-980852793"
 }
 ]
@@ -489,6 +503,7 @@
 {
 "legacyResourceId": "45872981377081",
 "price": "79.99",
+"compareAtPrice": "129.99",
 "sku": "OEP-981377081"
 }
 ]
@@ -523,6 +538,7 @@
 {
 "legacyResourceId": "45872981508153",
 "price": "79.99",
+"compareAtPrice": "129.99",
 "sku": "OEP-981508153"
 }
 ]
@@ -557,6 +573,7 @@
 {
 "legacyResourceId": "45872981540921",
 "price": "79.99",
+"compareAtPrice": "129.99",
 "sku": "OEP-981540921"
 }
 ]
@@ -591,6 +608,7 @@
 {
 "legacyResourceId": "45872981966905",
 "price": "79.99",
+"compareAtPrice": "129.99",
 "sku": "OEP-981966905"
 }
 ]
@@ -625,6 +643,7 @@
 {
 "legacyResourceId": "45872983507001",
 "price": "79.99",
+"compareAtPrice": "129.99",
 "sku": "OEP-983507001"
 }
 ]
@@ -659,6 +678,7 @@
 {
 "legacyResourceId": "45872984784953",
 "price": "79.99",
+"compareAtPrice": "129.99",
 "sku": "OEP-984784953"
 }
 ]
@@ -693,6 +713,7 @@
 {
 "legacyResourceId": "45872985178169",
 "price": "79.99",
+"compareAtPrice": "129.99",
 "sku": "OEP-985178169"
 }
 ]
@@ -727,6 +748,7 @@
 {
 "legacyResourceId": "45872985473081",
 "price": "79.99",
+"compareAtPrice": "129.99",
 "sku": "OEP-985473081"
 }
 ]
@@ -761,6 +783,7 @@
 {
 "legacyResourceId": "45872985735225",
 "price": "79.99",
+"compareAtPrice": "129.99",
 "sku": "OEP-985735225"
 }
 ]
@@ -795,6 +818,7 @@
 {
 "legacyResourceId": "45872985833529",
 "price": "79.99",
+"compareAtPrice": "129.99",
 "sku": "OEP-985833529"
 }
 ]
@@ -829,6 +853,7 @@
 {
 "legacyResourceId": "45872987013177",
 "price": "79.99",
+"compareAtPrice": "129.99",
 "sku": "OEP-987013177"
 }
 ]
@@ -863,6 +888,7 @@
 {
 "legacyResourceId": "45872987799609",
 "price": "79.99",
+"compareAtPrice": "129.99",
 "sku": "OEP-987799609"
 }
 ]
@@ -897,6 +923,7 @@
 {
 "legacyResourceId": "45872989405241",
 "price": "79.99",
+"compareAtPrice": "129.99",
 "sku": "OEP-989405241"
 }
 ]
@@ -931,6 +958,7 @@
 {
 "legacyResourceId": "45872989831225",
 "price": "79.99",
+"compareAtPrice": "129.99",
 "sku": "OEP-989831225"
 }
 ]
@@ -965,6 +993,7 @@
 {
 "legacyResourceId": "45873032855609",
 "price": "79.99",
+"compareAtPrice": "129.99",
 "sku": "OEP-032855609"
 }
 ]
@@ -999,6 +1028,7 @@
 {
 "legacyResourceId": "45873033281593",
 "price": "79.99",
+"compareAtPrice": "129.99",
 "sku": "OEP-033281593"
 }
 ]
@@ -1033,6 +1063,7 @@
 {
 "legacyResourceId": "45873033543737",
 "price": "79.99",
+"compareAtPrice": "129.99",
 "sku": "OEP-033543737"
 }
 ]
@@ -1067,6 +1098,7 @@
 {
 "legacyResourceId": "45873033609273",
 "price": "79.99",
+"compareAtPrice": "129.99",
 "sku": "OEP-033609273"
 }
 ]
@@ -1101,6 +1133,7 @@
 {
 "legacyResourceId": "45873033805881",
 "price": "79.99",
+"compareAtPrice": "129.99",
 "sku": "OEP-033805881"
 }
 ]
@@ -1135,6 +1168,7 @@
 {
 "legacyResourceId": "50785135820857",
 "price": "79.99",
+"compareAtPrice": "120.00",
 "sku": "OEP-135820857"
 }
 ]
@@ -1169,6 +1203,7 @@
 {
 "legacyResourceId": "50785171111993",
 "price": "79.99",
+"compareAtPrice": "120.00",
 "sku": "OEP-171111993"
 }
 ]
@@ -1203,6 +1238,7 @@
 {
 "legacyResourceId": "50785274527801",
 "price": "79.99",
+"compareAtPrice": "120.00",
 "sku": "OEP-274527801"
 }
 ]
@@ -1237,6 +1273,7 @@
 {
 "legacyResourceId": "51442110758969",
 "price": "85.00",
+"compareAtPrice": "135.00",
 "sku": "OEPFC-12225589"
 }
 ]
@@ -1271,6 +1308,7 @@
 {
 "legacyResourceId": "51442111119417",
 "price": "85.00",
+"compareAtPrice": "135.00",
 "sku": "OEPFC-12225590"
 }
 ]
@@ -1305,6 +1343,7 @@
 {
 "legacyResourceId": "51442111316025",
 "price": "85.00",
+"compareAtPrice": "135.00",
 "sku": "OEPFC-12225591"
 }
 ]
@@ -1339,6 +1378,7 @@
 {
 "legacyResourceId": "51442111545401",
 "price": "85.00",
+"compareAtPrice": "135.00",
 "sku": "OEPFC-12225592"
 }
 ]
@@ -1373,6 +1413,7 @@
 {
 "legacyResourceId": "51442111971385",
 "price": "85.00",
+"compareAtPrice": "135.00",
 "sku": "OEPFC-12225593"
 }
 ]
@@ -1407,6 +1448,7 @@
 {
 "legacyResourceId": "51442112167993",
 "price": "85.00",
+"compareAtPrice": "135.00",
 "sku": "OEPFC-12225594"
 }
 ]
@@ -1441,6 +1483,7 @@
 {
 "legacyResourceId": "51442100109369",
 "price": "95.00",
+"compareAtPrice": "145.00",
 "sku": "OEPFC-12225555"
 }
 ]
@@ -1475,6 +1518,7 @@
 {
 "legacyResourceId": "45937094524985",
 "price": "109.95",
+"compareAtPrice": "125.00",
 "sku": "OEP-094524985"
 }
 ]
@@ -1509,6 +1553,7 @@
 {
 "legacyResourceId": "45947409301561",
 "price": "109.95",
+"compareAtPrice": "125.00",
 "sku": "OEP-409301561"
 }
 ]
@@ -1543,6 +1588,7 @@
 {
 "legacyResourceId": "32228313677",
 "price": "124.99",
+"compareAtPrice": "137.25",
 "sku": "9781948558099"
 }
 ]
@@ -1577,6 +1623,7 @@
 {
 "legacyResourceId": "50933854470201",
 "price": "124.99",
+"compareAtPrice": "174.99",
 "sku": "OEP-129882169"
 }
 ]
@@ -1611,6 +1658,7 @@
 {
 "legacyResourceId": "50934887743545",
 "price": "124.99",
+"compareAtPrice": "174.99",
 "sku": "OEP-205051961"
 }
 ]
@@ -1645,6 +1693,7 @@
 {
 "legacyResourceId": "18815488491577",
 "price": "125.00",
+"compareAtPrice": "140.00",
 "sku": "835562-A"
 }
 ]
@@ -1679,6 +1728,7 @@
 {
 "legacyResourceId": "38957669453",
 "price": "129.95",
+"compareAtPrice": "145.00",
 "sku": "1110000011769"
 }
 ]
@@ -1713,6 +1763,7 @@
 {
 "legacyResourceId": "38958192077",
 "price": "129.95",
+"compareAtPrice": "145.00",
 "sku": "332034-A"
 }
 ]
@@ -1747,6 +1798,7 @@
 {
 "legacyResourceId": "45966268203065",
 "price": "145.00",
+"compareAtPrice": "245.00",
 "sku": "OEP-268203065"
 }
 ]
@@ -1781,6 +1833,7 @@
 {
 "legacyResourceId": "50934012444729",
 "price": "149.99",
+"compareAtPrice": "199.99",
 "sku": "OEP-145152057"
 }
 ]
@@ -1815,6 +1868,7 @@
 {
 "legacyResourceId": "50935091593273",
 "price": "149.99",
+"compareAtPrice": "199.99",
 "sku": "OEP-221927481"
 }
 ]
@@ -1849,6 +1903,7 @@
 {
 "legacyResourceId": "31693351878713",
 "price": "195.00",
+"compareAtPrice": "220.00",
 "sku": "3833586-A"
 }
 ]
@@ -1883,6 +1938,7 @@
 {
 "legacyResourceId": "31693391921209",
 "price": "195.00",
+"compareAtPrice": "220.00",
 "sku": "3834627-A"
 }
 ]
@@ -1917,6 +1973,7 @@
 {
 "legacyResourceId": "36976654450745",
 "price": "195.00",
+"compareAtPrice": "220.00",
 "sku": "3829328-A"
 }
 ]
@@ -1951,6 +2008,7 @@
 {
 "legacyResourceId": "39347468271673",
 "price": "195.00",
+"compareAtPrice": "220.00",
 "sku": "6241986-A"
 }
 ]
@@ -1985,6 +2043,7 @@
 {
 "legacyResourceId": "39353186517049",
 "price": "195.00",
+"compareAtPrice": "279.00",
 "sku": "6252326-A"
 }
 ]
@@ -2019,6 +2078,7 @@
 {
 "legacyResourceId": "39353367298105",
 "price": "195.00",
+"compareAtPrice": "220.00",
 "sku": "6253319-A"
 }
 ]
@@ -2053,6 +2113,7 @@
 {
 "legacyResourceId": "39353369231417",
 "price": "195.00",
+"compareAtPrice": "220.00",
 "sku": "6253336-A"
 }
 ]
@@ -2087,6 +2148,7 @@
 {
 "legacyResourceId": "45909053341753",
 "price": "199.00",
+"compareAtPrice": "299.00",
 "sku": "OEP-053341753"
 }
 ]
@@ -2121,6 +2183,7 @@
 {
 "legacyResourceId": "46297818759225",
 "price": "225.00",
+"compareAtPrice": "325.00",
 "sku": "OEP-818759225"
 }
 ]
@@ -2155,6 +2218,7 @@
 {
 "legacyResourceId": "46297953632313",
 "price": "225.00",
+"compareAtPrice": "325.00",
 "sku": "OEP-953632313"
 }
 ]
@@ -2189,6 +2253,7 @@
 {
 "legacyResourceId": "46297897304121",
 "price": "225.00",
+"compareAtPrice": "325.00",
 "sku": "OEP-897304121"
 }
 ]
@@ -2223,6 +2288,7 @@
 {
 "legacyResourceId": "46297680019513",
 "price": "225.00",
+"compareAtPrice": "325.00",
 "sku": "OEP-680019513"
 }
 ]
@@ -2257,6 +2323,7 @@
 {
 "legacyResourceId": "31522011611193",
 "price": "240.00",
+"compareAtPrice": "275.00",
 "sku": "31522011611193"
 }
 ]
@@ -2291,6 +2358,7 @@
 {
 "legacyResourceId": "31522168733753",
 "price": "240.00",
+"compareAtPrice": "275.00",
 "sku": "9781455912797-LA-1"
 }
 ]
@@ -2325,6 +2393,7 @@
 {
 "legacyResourceId": "45960102608953",
 "price": "249.95",
+"compareAtPrice": "350.00",
 "sku": "OEP-102608953"
 }
 ]
@@ -2359,6 +2428,7 @@
 {
 "legacyResourceId": "45960175714361",
 "price": "249.95",
+"compareAtPrice": "350.00",
 "sku": "OEP-175714361"
 }
 ]
@@ -2393,6 +2463,7 @@
 {
 "legacyResourceId": "45973993324601",
 "price": "249.95",
+"compareAtPrice": "350.00",
 "sku": "OEP-993324601"
 }
 ]
@@ -2427,6 +2498,7 @@
 {
 "legacyResourceId": "46206835228729",
 "price": "249.95",
+"compareAtPrice": "280.00",
 "sku": "OEP-835228729"
 }
 ]
@@ -2461,6 +2533,7 @@
 {
 "legacyResourceId": "46206836998201",
 "price": "249.95",
+"compareAtPrice": "280.00",
 "sku": "OEP-836998201"
 }
 ]
@@ -2495,6 +2568,7 @@
 {
 "legacyResourceId": "31693376979001",
 "price": "250.00",
+"compareAtPrice": "279.00",
 "sku": "3833617-A"
 }
 ]
@@ -2529,6 +2603,7 @@
 {
 "legacyResourceId": "33042872533049",
 "price": "250.00",
+"compareAtPrice": "279.00",
 "sku": "4663788-A"
 }
 ]
@@ -2563,6 +2638,7 @@
 {
 "legacyResourceId": "33056114835513",
 "price": "250.00",
+"compareAtPrice": "279.00",
 "sku": "4726152-A"
 }
 ]
@@ -2597,6 +2673,7 @@
 {
 "legacyResourceId": "39347470860345",
 "price": "250.00",
+"compareAtPrice": "279.00",
 "sku": "6242003-A"
 }
 ]
@@ -2631,6 +2708,7 @@
 {
 "legacyResourceId": "43803433238585",
 "price": "250.00",
+"compareAtPrice": "279.00",
 "sku": "3829640-A"
 }
 ]
@@ -2665,6 +2743,7 @@
 {
 "legacyResourceId": "45955585179705",
 "price": "250.00",
+"compareAtPrice": "350.00",
 "sku": "OEP-585179705"
 }
 ]
@@ -2699,6 +2778,7 @@
 {
 "legacyResourceId": "31672108122169",
 "price": "275.00",
+"compareAtPrice": "310.00",
 "sku": "3831230-A"
 }
 ]
@@ -2733,6 +2813,7 @@
 {
 "legacyResourceId": "46207315279929",
 "price": "279.95",
+"compareAtPrice": "315.00",
 "sku": "OEP-315279929"
 }
 ]
@@ -2767,6 +2848,7 @@
 {
 "legacyResourceId": "46207317016633",
 "price": "279.95",
+"compareAtPrice": "315.00",
 "sku": "OEP-317016633"
 }
 ]
@@ -2801,6 +2883,7 @@
 {
 "legacyResourceId": "46209456341049",
 "price": "279.95",
+"compareAtPrice": "315.00",
 "sku": "OEP-456341049"
 }
 ]
@@ -2835,6 +2918,7 @@
 {
 "legacyResourceId": "46209456898105",
 "price": "279.95",
+"compareAtPrice": "315.00",
 "sku": "OEP-456898105"
 }
 ]
@@ -2869,6 +2953,7 @@
 {
 "legacyResourceId": "31670020997177",
 "price": "290.00",
+"compareAtPrice": "325.00",
 "sku": "3829407-A"
 }
 ]
@@ -2903,6 +2988,7 @@
 {
 "legacyResourceId": "31670073229369",
 "price": "290.00",
+"compareAtPrice": "325.00",
 "sku": "3829392-A"
 }
 ]
@@ -2937,6 +3023,7 @@
 {
 "legacyResourceId": "31672086233145",
 "price": "290.00",
+"compareAtPrice": "325.00",
 "sku": "3831119-A"
 }
 ]
@@ -2971,6 +3058,7 @@
 {
 "legacyResourceId": "39347461292089",
 "price": "290.00",
+"compareAtPrice": "325.00",
 "sku": "6241936-A"
 }
 ]
@@ -3005,6 +3093,7 @@
 {
 "legacyResourceId": "39347464110137",
 "price": "290.00",
+"compareAtPrice": "325.00",
 "sku": "6241954-A"
 }
 ]
@@ -3039,6 +3128,7 @@
 {
 "legacyResourceId": "46283539480633",
 "price": "295.00",
+"compareAtPrice": "395.00",
 "sku": "OEP-539480633"
 }
 ]
@@ -3073,6 +3163,7 @@
 {
 "legacyResourceId": "45937876992057",
 "price": "295.00",
+"compareAtPrice": "395.00",
 "sku": "OEP-876992057"
 }
 ]
@@ -3107,6 +3198,7 @@
 {
 "legacyResourceId": "45937875681337",
 "price": "295.00",
+"compareAtPrice": "395.00",
 "sku": "OEP-875681337"
 }
 ]
@@ -3141,6 +3233,7 @@
 {
 "legacyResourceId": "45937881120825",
 "price": "295.00",
+"compareAtPrice": "395.00",
 "sku": "OEP-881120825"
 }
 ]
@@ -3175,6 +3268,7 @@
 {
 "legacyResourceId": "45937883971641",
 "price": "295.00",
+"compareAtPrice": "395.00",
 "sku": "OEP-883971641"
 }
 ]
@@ -3209,6 +3303,7 @@
 {
 "legacyResourceId": "46033170300985",
 "price": "295.00",
+"compareAtPrice": "395.00",
 "sku": "OEP-170300985"
 }
 ]
@@ -3243,6 +3338,7 @@
 {
 "legacyResourceId": "46283576344633",
 "price": "295.00",
+"compareAtPrice": "395.00",
 "sku": "OEP-576344633"
 }
 ]
@@ -3277,6 +3373,7 @@
 {
 "legacyResourceId": "45892327702585",
 "price": "295.00",
+"compareAtPrice": "395.00",
 "sku": "OEP-327702585"
 }
 ]
@@ -3311,6 +3408,7 @@
 {
 "legacyResourceId": "45938040963129",
 "price": "295.00",
+"compareAtPrice": "395.00",
 "sku": "OEP-040963129"
 }
 ]
@@ -3345,6 +3443,7 @@
 {
 "legacyResourceId": "45937885282361",
 "price": "295.00",
+"compareAtPrice": "395.00",
 "sku": "OEP-885282361"
 }
 ]
@@ -3379,6 +3478,7 @@
 {
 "legacyResourceId": "45938043420729",
 "price": "295.00",
+"compareAtPrice": "395.00",
 "sku": "OEP-043420729"
 }
 ]
@@ -3413,6 +3513,7 @@
 {
 "legacyResourceId": "45729003110457",
 "price": "295.00",
+"compareAtPrice": "395.00",
 "sku": "OEP-003110457"
 }
 ]
@@ -3447,6 +3548,7 @@
 {
 "legacyResourceId": "45938044796985",
 "price": "295.00",
+"compareAtPrice": "395.00",
 "sku": "OEP-044796985"
 }
 ]
@@ -3481,6 +3583,7 @@
 {
 "legacyResourceId": "46127615934521",
 "price": "295.00",
+"compareAtPrice": "395.00",
 "sku": "OEP-615934521"
 }
 ]
@@ -3515,6 +3618,7 @@
 {
 "legacyResourceId": "45938064719929",
 "price": "295.00",
+"compareAtPrice": "395.00",
 "sku": "OEP-064719929"
 }
 ]
@@ -3549,6 +3653,7 @@
 {
 "legacyResourceId": "45938094178361",
 "price": "295.00",
+"compareAtPrice": "395.00",
 "sku": "OEP-094178361"
 }
 ]
@@ -3583,6 +3688,7 @@
 {
 "legacyResourceId": "45922601304121",
 "price": "295.00",
+"compareAtPrice": "395.00",
 "sku": "OEP-601304121"
 }
 ]
@@ -3617,6 +3723,7 @@
 {
 "legacyResourceId": "45938100109369",
 "price": "295.00",
+"compareAtPrice": "395.00",
 "sku": "OEP-100109369"
 }
 ]
@@ -3651,6 +3758,7 @@
 {
 "legacyResourceId": "45938106073145",
 "price": "295.00",
+"compareAtPrice": "395.00",
 "sku": "OEP-106073145"
 }
 ]
@@ -3685,6 +3793,7 @@
 {
 "legacyResourceId": "46033170432057",
 "price": "295.00",
+"compareAtPrice": "395.00",
 "sku": "OEP-170432057"
 }
 ]
@@ -3719,6 +3828,7 @@
 {
 "legacyResourceId": "45938108661817",
 "price": "295.00",
+"compareAtPrice": "395.00",
 "sku": "OEP-108661817"
 }
 ]
@@ -3753,6 +3863,7 @@
 {
 "legacyResourceId": "46033170497593",
 "price": "295.00",
+"compareAtPrice": "395.00",
 "sku": "OEP-170497593"
 }
 ]
@@ -3787,6 +3898,7 @@
 {
 "legacyResourceId": "45938103418937",
 "price": "295.00",
+"compareAtPrice": "395.00",
 "sku": "OEP-103418937"
 }
 ]
@@ -3821,6 +3933,7 @@
 {
 "legacyResourceId": "46265489981497",
 "price": "295.00",
+"compareAtPrice": "395.00",
 "sku": "OEP-489981497"
 }
 ]
@@ -3855,6 +3968,7 @@
 {
 "legacyResourceId": "46265497223225",
 "price": "295.00",
+"compareAtPrice": "395.00",
 "sku": "OEP-497223225"
 }
 ]
@@ -3889,6 +4003,7 @@
 {
 "legacyResourceId": "46265498861625",
 "price": "295.00",
+"compareAtPrice": "395.00",
 "sku": "OEP-498861625"
 }
 ]
@@ -3923,6 +4038,7 @@
 {
 "legacyResourceId": "46297422364729",
 "price": "495.00",
+"compareAtPrice": "595.00",
 "sku": "OEP-422364729"
 }
 ]
@@ -3957,6 +4073,7 @@
 {
 "legacyResourceId": "45966289928249",
 "price": "295.00",
+"compareAtPrice": "395.00",
 "sku": "OEP-289928249"
 }
 ]
@@ -3991,6 +4108,7 @@
 {
 "legacyResourceId": "46349146488889",
 "price": "295.00",
+"compareAtPrice": "395.00",
 "sku": "OEP-146488889"
 }
 ]
@@ -4025,6 +4143,7 @@
 {
 "legacyResourceId": "46349089079353",
 "price": "295.00",
+"compareAtPrice": "395.00",
 "sku": "OEP-089079353"
 }
 ]
@@ -4059,6 +4178,7 @@
 {
 "legacyResourceId": "46349126402105",
 "price": "295.00",
+"compareAtPrice": "395.00",
 "sku": "OEP-126402105"
 }
 ]
@@ -4093,6 +4213,7 @@
 {
 "legacyResourceId": "46349183451193",
 "price": "295.00",
+"compareAtPrice": "395.00",
 "sku": "OEP-183451193"
 }
 ]
@@ -4127,6 +4248,7 @@
 {
 "legacyResourceId": "46349111951417",
 "price": "295.00",
+"compareAtPrice": "395.00",
 "sku": "OEP-111951417"
 }
 ]
@@ -4161,6 +4283,7 @@
 {
 "legacyResourceId": "46349161660473",
 "price": "295.00",
+"compareAtPrice": "395.00",
 "sku": "OEP-161660473"
 }
 ]
@@ -4195,6 +4318,7 @@
 {
 "legacyResourceId": "46266903855161",
 "price": "295.00",
+"compareAtPrice": "395.00",
 "sku": "OEP-903855161"
 }
 ]
@@ -4229,6 +4353,7 @@
 {
 "legacyResourceId": "46267800191033",
 "price": "295.00",
+"compareAtPrice": "395.00",
 "sku": "OEP-800191033"
 }
 ]
@@ -4263,6 +4388,7 @@
 {
 "legacyResourceId": "46439955955769",
 "price": "295.00",
+"compareAtPrice": "395.00",
 "sku": "OEP-955955769"
 }
 ]
@@ -4297,6 +4423,7 @@
 {
 "legacyResourceId": "50934554624057",
 "price": "309.99",
+"compareAtPrice": "375.00",
 "sku": "OEP-1787720251"
 }
 ]
@@ -4331,6 +4458,7 @@
 {
 "legacyResourceId": "50935144906809",
 "price": "309.99",
+"compareAtPrice": "375.00",
 "sku": "OEP-366499897"
 }
 ]
@@ -4365,6 +4493,7 @@
 {
 "legacyResourceId": "31670546792505",
 "price": "335.00",
+"compareAtPrice": "375.00",
 "sku": "3829907-A"
 }
 ]
@@ -4399,6 +4528,7 @@
 {
 "legacyResourceId": "46282704584761",
 "price": "345.00",
+"compareAtPrice": "445.00",
 "sku": "OEP-704584761"
 }
 ]
@@ -4433,6 +4563,7 @@
 {
 "legacyResourceId": "45909013364793",
 "price": "345.00",
+"compareAtPrice": "445.00",
 "sku": "OEP-013364793"
 }
 ]
@@ -4467,6 +4598,7 @@
 {
 "legacyResourceId": "45909022441529",
 "price": "345.00",
+"compareAtPrice": "445.00",
 "sku": "OEP-022441529"
 }
 ]
@@ -4501,6 +4633,7 @@
 {
 "legacyResourceId": "45909043413049",
 "price": "345.00",
+"compareAtPrice": "445.00",
 "sku": "OEP-043413049"
 }
 ]
@@ -4535,6 +4668,7 @@
 {
 "legacyResourceId": "46213731287097",
 "price": "349.95",
+"compareAtPrice": "395.00",
 "sku": "OEP-731287097"
 }
 ]
@@ -4569,6 +4703,7 @@
 {
 "legacyResourceId": "46213731942457",
 "price": "349.95",
+"compareAtPrice": "395.00",
 "sku": "OEP-731942457"
 }
 ]
@@ -4603,6 +4738,7 @@
 {
 "legacyResourceId": "46205952032825",
 "price": "349.95",
+"compareAtPrice": "395.00",
 "sku": "OEP-952032825"
 }
 ]
@@ -4637,6 +4773,7 @@
 {
 "legacyResourceId": "46205957701689",
 "price": "349.95",
+"compareAtPrice": "395.00",
 "sku": "OEP-957701689"
 }
 ]
@@ -4671,6 +4808,7 @@
 {
 "legacyResourceId": "19313111990329",
 "price": "350.00",
+"compareAtPrice": "390.00",
 "sku": "9781094881157"
 }
 ]
@@ -4705,6 +4843,7 @@
 {
 "legacyResourceId": "19319419732025",
 "price": "350.00",
+"compareAtPrice": "390.00",
 "sku": "9781095170144"
 }
 ]
@@ -4739,6 +4878,7 @@
 {
 "legacyResourceId": "31343909077049",
 "price": "350.00",
+"compareAtPrice": "390.00",
 "sku": "31343909077049"
 }
 ]
@@ -4773,6 +4913,7 @@
 {
 "legacyResourceId": "39303835254841",
 "price": "350.00",
+"compareAtPrice": "390.00",
 "sku": "39303835254841"
 }
 ]
@@ -4807,6 +4948,7 @@
 {
 "legacyResourceId": "31487617531961",
 "price": "350.00",
+"compareAtPrice": "390.00",
 "sku": "31487617531961"
 }
 ]
@@ -4841,6 +4983,7 @@
 {
 "legacyResourceId": "31663876931641",
 "price": "350.00",
+"compareAtPrice": "389.50",
 "sku": "3828117-A"
 }
 ]
@@ -4875,6 +5018,7 @@
 {
 "legacyResourceId": "31670543220793",
 "price": "350.00",
+"compareAtPrice": "389.50",
 "sku": "3829640-A"
 }
 ]
@@ -4909,6 +5053,7 @@
 {
 "legacyResourceId": "31674237616185",
 "price": "350.00",
+"compareAtPrice": "390.00",
 "sku": "31693391921209"
 }
 ]
@@ -4943,6 +5088,7 @@
 {
 "legacyResourceId": "31820502466617",
 "price": "350.00",
+"compareAtPrice": "390.00",
 "sku": "31820502466617"
 }
 ]
@@ -4977,6 +5123,7 @@
 {
 "legacyResourceId": "39353186779193",
 "price": "350.00",
+"compareAtPrice": "390.00",
 "sku": "39353186779193"
 }
 ]
@@ -5011,6 +5158,7 @@
 {
 "legacyResourceId": "41165580369977",
 "price": "350.00",
+"compareAtPrice": "490.00",
 "sku": "41165580369977"
 }
 ]
@@ -5045,6 +5193,7 @@
 {
 "legacyResourceId": "41165705216057",
 "price": "350.00",
+"compareAtPrice": "390.00",
 "sku": "41165705216057"
 }
 ]
@@ -5079,6 +5228,7 @@
 {
 "legacyResourceId": "41166301364281",
 "price": "350.00",
+"compareAtPrice": "390.00",
 "sku": "41166301364281"
 }
 ]
@@ -5113,6 +5263,7 @@
 {
 "legacyResourceId": "41314834153529",
 "price": "350.00",
+"compareAtPrice": "389.00",
 "sku": "4192424-A"
 }
 ]
@@ -5147,6 +5298,7 @@
 {
 "legacyResourceId": "44069982765113",
 "price": "350.00",
+"compareAtPrice": "490.00",
 "sku": "OEP-982765113"
 }
 ]
@@ -5181,6 +5333,7 @@
 {
 "legacyResourceId": "44070067568697",
 "price": "350.00",
+"compareAtPrice": "390.00",
 "sku": "OEP-067568697"
 }
 ]
@@ -5215,6 +5368,7 @@
 {
 "legacyResourceId": "44070234423353",
 "price": "350.00",
+"compareAtPrice": "390.00",
 "sku": "OEP-234423353"
 }
 ]
@@ -5249,6 +5403,7 @@
 {
 "legacyResourceId": "31518024859705",
 "price": "360.00",
+"compareAtPrice": "400.00",
 "sku": "9781455922994"
 }
 ]
@@ -5283,6 +5438,7 @@
 {
 "legacyResourceId": "44193376010297",
 "price": "395.00",
+"compareAtPrice": "440.00",
 "sku": "491526-A"
 }
 ]
@@ -5317,6 +5473,7 @@
 {
 "legacyResourceId": "46432396967993",
 "price": "395.00",
+"compareAtPrice": "495.00",
 "sku": "2837220-A-1"
 }
 ]
@@ -5351,6 +5508,7 @@
 {
 "legacyResourceId": "46432394018873",
 "price": "395.00",
+"compareAtPrice": "495.00",
 "sku": "2837217-A-1"
 }
 ]
@@ -5385,6 +5543,7 @@
 {
 "legacyResourceId": "31291007205433",
 "price": "395.00",
+"compareAtPrice": "440.00",
 "sku": "3334580-A"
 }
 ]
@@ -5419,6 +5578,7 @@
 {
 "legacyResourceId": "45333789769785",
 "price": "395.00",
+"compareAtPrice": "440.00",
 "sku": "OEP-789769785"
 }
 ]
@@ -5453,6 +5613,7 @@
 {
 "legacyResourceId": "46279483392057",
 "price": "395.00",
+"compareAtPrice": "495.00",
 "sku": "OEP-483392057"
 }
 ]
@@ -5487,6 +5648,7 @@
 {
 "legacyResourceId": "46286291697721",
 "price": "395.00",
+"compareAtPrice": "495.00",
 "sku": "OEP-291697721"
 }
 ]
@@ -5521,6 +5683,7 @@
 {
 "legacyResourceId": "45965887471673",
 "price": "395.00",
+"compareAtPrice": "495.00",
 "sku": "OEP-887471673"
 }
 ]
@@ -5555,6 +5718,7 @@
 {
 "legacyResourceId": "46454010085433",
 "price": "399.95",
+"compareAtPrice": "495.00",
 "sku": "OEP-010085433"
 }
 ]
@@ -5589,6 +5753,7 @@
 {
 "legacyResourceId": "46454010216505",
 "price": "399.95",
+"compareAtPrice": "495.00",
 "sku": "OEP-010216505"
 }
 ]
@@ -5623,6 +5788,7 @@
 {
 "legacyResourceId": "46290835406905",
 "price": "399.95",
+"compareAtPrice": "495.00",
 "sku": "OEP-835406905"
 }
 ]
@@ -5657,6 +5823,7 @@
 {
 "legacyResourceId": "46290835800121",
 "price": "399.95",
+"compareAtPrice": "495.00",
 "sku": "OEP-835800121"
 }
 ]
@@ -5691,6 +5858,7 @@
 {
 "legacyResourceId": "31670106226745",
 "price": "409.00",
+"compareAtPrice": "455.00",
 "sku": "3829381-A"
 }
 ]
@@ -5725,6 +5893,7 @@
 {
 "legacyResourceId": "31670111141945",
 "price": "409.00",
+"compareAtPrice": "455.00",
 "sku": "3829328-A"
 }
 ]
@@ -5759,6 +5928,7 @@
 {
 "legacyResourceId": "39347459194937",
 "price": "409.00",
+"compareAtPrice": "455.00",
 "sku": "6241913-A"
 }
 ]
@@ -5793,6 +5963,7 @@
 {
 "legacyResourceId": "39353367691321",
 "price": "409.00",
+"compareAtPrice": "455.00",
 "sku": "39353367691321"
 }
 ]
@@ -5827,6 +5998,7 @@
 {
 "legacyResourceId": "46297816662073",
 "price": "425.00",
+"compareAtPrice": "625.00",
 "sku": "OEP-816662073"
 }
 ]
@@ -5861,6 +6033,7 @@
 {
 "legacyResourceId": "46297951961145",
 "price": "425.00",
+"compareAtPrice": "625.00",
 "sku": "OEP-951961145"
 }
 ]
@@ -5895,6 +6068,7 @@
 {
 "legacyResourceId": "46297888882745",
 "price": "425.00",
+"compareAtPrice": "625.00",
 "sku": "OEP-888882745"
 }
 ]
@@ -5929,6 +6103,7 @@
 {
 "legacyResourceId": "46297678446649",
 "price": "425.00",
+"compareAtPrice": "625.00",
 "sku": "OEP-678446649"
 }
 ]
@@ -5963,6 +6138,7 @@
 {
 "legacyResourceId": "46190881275961",
 "price": "459.99",
+"compareAtPrice": "600.00",
 "sku": "OEP-881275961"
 }
 ]
@@ -5997,6 +6173,7 @@
 {
 "legacyResourceId": "31674195279929",
 "price": "468.00",
+"compareAtPrice": "521.00",
 "sku": "31693351878713"
 }
 ]
@@ -6031,6 +6208,7 @@
 {
 "legacyResourceId": "46283468111929",
 "price": "495.00",
+"compareAtPrice": "595.00",
 "sku": "OEP-468111929"
 }
 ]
@@ -6065,6 +6243,7 @@
 {
 "legacyResourceId": "46279486767161",
 "price": "495.00",
+"compareAtPrice": "695.00",
 "sku": "OEP-486767161"
 }
 ]
@@ -6099,6 +6278,7 @@
 {
 "legacyResourceId": "45850918322233",
 "price": "495.00",
+"compareAtPrice": "695.00",
 "sku": "OEP-918322233"
 }
 ]
@@ -6133,6 +6313,7 @@
 {
 "legacyResourceId": "45851990556729",
 "price": "495.00",
+"compareAtPrice": "695.00",
 "sku": "OEP-990556729"
 }
 ]
@@ -6167,6 +6348,7 @@
 {
 "legacyResourceId": "45851998486585",
 "price": "495.00",
+"compareAtPrice": "695.00",
 "sku": "OEP-998486585"
 }
 ]
@@ -6201,6 +6383,7 @@
 {
 "legacyResourceId": "46298040696889",
 "price": "495.00",
+"compareAtPrice": "595.00",
 "sku": "OEP-040696889"
 }
 ]
@@ -6235,6 +6418,7 @@
 {
 "legacyResourceId": "45954308210745",
 "price": "495.00",
+"compareAtPrice": "695.00",
 "sku": "OEP-308210745"
 }
 ]
@@ -6269,6 +6453,7 @@
 {
 "legacyResourceId": "46235418230841",
 "price": "495.00",
+"compareAtPrice": "695.00",
 "sku": "OEP-418230841"
 }
 ]
@@ -6303,6 +6488,7 @@
 {
 "legacyResourceId": "46235450441785",
 "price": "495.00",
+"compareAtPrice": "695.00",
 "sku": "OEP-450441785"
 }
 ]
@@ -6337,6 +6523,7 @@
 {
 "legacyResourceId": "46235499462713",
 "price": "495.00",
+"compareAtPrice": "695.00",
 "sku": "OEP-499462713"
 }
 ]
@@ -6371,6 +6558,7 @@
 {
 "legacyResourceId": "46265238650937",
 "price": "495.00",
+"compareAtPrice": "695.00",
 "sku": "OEP-238650937"
 }
 ]
@@ -6405,6 +6593,7 @@
 {
 "legacyResourceId": "46265516785721",
 "price": "495.00",
+"compareAtPrice": "695.00",
 "sku": "OEP-516785721"
 }
 ]
@@ -6439,6 +6628,7 @@
 {
 "legacyResourceId": "46273848180793",
 "price": "495.00",
+"compareAtPrice": "695.00",
 "sku": "OEP-848180793"
 }
 ]
@@ -6473,6 +6663,7 @@
 {
 "legacyResourceId": "46274023784505",
 "price": "495.00",
+"compareAtPrice": "695.00",
 "sku": "OEP-023784505"
 }
 ]
@@ -6507,6 +6698,7 @@
 {
 "legacyResourceId": "46274241429561",
 "price": "495.00",
+"compareAtPrice": "695.00",
 "sku": "OEP-241429561"
 }
 ]
@@ -6541,6 +6733,7 @@
 {
 "legacyResourceId": "46283079254073",
 "price": "499.95",
+"compareAtPrice": "650.00",
 "sku": "OEP-079254073"
 }
 ]
@@ -6575,6 +6768,7 @@
 {
 "legacyResourceId": "46285985054777",
 "price": "499.95",
+"compareAtPrice": "650.00",
 "sku": "OEP-985054777"
 }
 ]
@@ -6609,6 +6803,7 @@
 {
 "legacyResourceId": "46286544633913",
 "price": "499.95",
+"compareAtPrice": "650.00",
 "sku": "OEP-544633913"
 }
 ]
@@ -6643,6 +6838,7 @@
 {
 "legacyResourceId": "46295086104633",
 "price": "499.95",
+"compareAtPrice": "650.00",
 "sku": "OEP-086104633"
 }
 ]
@@ -6677,6 +6873,7 @@
 {
 "legacyResourceId": "46279389282361",
 "price": "545.00",
+"compareAtPrice": "645.00",
 "sku": "OEP-389282361"
 }
 ]
@@ -6711,6 +6908,7 @@
 {
 "legacyResourceId": "46282939072569",
 "price": "545.00",
+"compareAtPrice": "645.00",
 "sku": "OEP-939072569"
 }
 ]
@@ -6745,6 +6943,7 @@
 {
 "legacyResourceId": "46283602624569",
 "price": "545.00",
+"compareAtPrice": "645.00",
 "sku": "OEP-602624569"
 }
 ]
@@ -6779,6 +6978,7 @@
 {
 "legacyResourceId": "46286869659705",
 "price": "545.00",
+"compareAtPrice": "645.00",
 "sku": "OEP-869659705"
 }
 ]
@@ -6813,6 +7013,7 @@
 {
 "legacyResourceId": "46297924239417",
 "price": "545.00",
+"compareAtPrice": "645.00",
 "sku": "OEP-924239417"
 }
 ]
@@ -6847,6 +7048,7 @@
 {
 "legacyResourceId": "46297769214009",
 "price": "545.00",
+"compareAtPrice": "645.00",
 "sku": "OEP-769214009"
 }
 ]
@@ -6881,6 +7083,7 @@
 {
 "legacyResourceId": "46279298678841",
 "price": "595.00",
+"compareAtPrice": "695.00",
 "sku": "OEP-298678841"
 }
 ]
@@ -6915,6 +7118,7 @@
 {
 "legacyResourceId": "46283386290233",
 "price": "595.00",
+"compareAtPrice": "695.00",
 "sku": "OEP-386290233"
 }
 ]
@@ -6949,6 +7153,7 @@
 {
 "legacyResourceId": "46282690363449",
 "price": "595.00",
+"compareAtPrice": "795.00",
 "sku": "OEP-690363449"
 }
 ]
@@ -6983,6 +7188,7 @@
 {
 "legacyResourceId": "46283557634105",
 "price": "595.00",
+"compareAtPrice": "795.00",
 "sku": "OEP-557634105"
 }
 ]
@@ -7017,6 +7223,7 @@
 {
 "legacyResourceId": "45843147128889",
 "price": "595.00",
+"compareAtPrice": "795.00",
 "sku": "OEP-147128889"
 }
 ]
@@ -7051,6 +7258,7 @@
 {
 "legacyResourceId": "45843147849785",
 "price": "595.00",
+"compareAtPrice": "795.00",
 "sku": "OEP-147849785"
 }
 ]
@@ -7085,6 +7293,7 @@
 {
 "legacyResourceId": "45843148243001",
 "price": "595.00",
+"compareAtPrice": "795.00",
 "sku": "OEP-148243001"
 }
 ]
@@ -7119,6 +7328,7 @@
 {
 "legacyResourceId": "45843148537913",
 "price": "595.00",
+"compareAtPrice": "795.00",
 "sku": "OEP-148537913"
 }
 ]
@@ -7153,6 +7363,7 @@
 {
 "legacyResourceId": "45843149127737",
 "price": "595.00",
+"compareAtPrice": "795.00",
 "sku": "OEP-149127737"
 }
 ]
@@ -7187,6 +7398,7 @@
 {
 "legacyResourceId": "45843149258809",
 "price": "595.00",
+"compareAtPrice": "795.00",
 "sku": "OEP-149258809"
 }
 ]
@@ -7221,6 +7433,7 @@
 {
 "legacyResourceId": "45843149488185",
 "price": "595.00",
+"compareAtPrice": "795.00",
 "sku": "OEP-149488185"
 }
 ]
@@ -7255,6 +7468,7 @@
 {
 "legacyResourceId": "45843149750329",
 "price": "595.00",
+"compareAtPrice": "795.00",
 "sku": "OEP-149750329"
 }
 ]
@@ -7289,6 +7503,7 @@
 {
 "legacyResourceId": "45843150110777",
 "price": "595.00",
+"compareAtPrice": "795.00",
 "sku": "OEP-150110777"
 }
 ]
@@ -7323,6 +7538,7 @@
 {
 "legacyResourceId": "45843150700601",
 "price": "595.00",
+"compareAtPrice": "795.00",
 "sku": "OEP-150700601"
 }
 ]
@@ -7357,6 +7573,7 @@
 {
 "legacyResourceId": "45843192250425",
 "price": "595.00",
+"compareAtPrice": "795.00",
 "sku": "OEP-192250425"
 }
 ]
@@ -7391,6 +7608,7 @@
 {
 "legacyResourceId": "45846581346361",
 "price": "595.00",
+"compareAtPrice": "795.00",
 "sku": "OEP-581346361"
 }
 ]
@@ -7425,6 +7643,7 @@
 {
 "legacyResourceId": "45846688366649",
 "price": "595.00",
+"compareAtPrice": "795.00",
 "sku": "OEP-688366649"
 }
 ]
@@ -7459,6 +7678,7 @@
 {
 "legacyResourceId": "45846791225401",
 "price": "595.00",
+"compareAtPrice": "795.00",
 "sku": "OEP-791225401"
 }
 ]
@@ -7493,6 +7713,7 @@
 {
 "legacyResourceId": "45846831890489",
 "price": "595.00",
+"compareAtPrice": "795.00",
 "sku": "OEP-831890489"
 }
 ]
@@ -7527,6 +7748,7 @@
 {
 "legacyResourceId": "45850907738169",
 "price": "595.00",
+"compareAtPrice": "795.00",
 "sku": "OEP-907738169"
 }
 ]
@@ -7561,6 +7783,7 @@
 {
 "legacyResourceId": "45850913669177",
 "price": "595.00",
+"compareAtPrice": "795.00",
 "sku": "OEP-913669177"
 }
 ]
@@ -7595,6 +7818,7 @@
 {
 "legacyResourceId": "46265221742649",
 "price": "595.00",
+"compareAtPrice": "795.00",
 "sku": "OEP-221742649"
 }
 ]
@@ -7629,6 +7853,7 @@
 {
 "legacyResourceId": "46265227771961",
 "price": "595.00",
+"compareAtPrice": "795.00",
 "sku": "OEP-227771961"
 }
 ]
@@ -7663,6 +7888,7 @@
 {
 "legacyResourceId": "46265527500857",
 "price": "595.00",
+"compareAtPrice": "795.00",
 "sku": "OEP-527500857"
 }
 ]
@@ -7697,6 +7923,7 @@
 {
 "legacyResourceId": "46278590103609",
 "price": "595.00",
+"compareAtPrice": "795.00",
 "sku": "OEP-590103609"
 }
 ]
@@ -7731,6 +7958,7 @@
 {
 "legacyResourceId": "46440737996857",
 "price": "595.00",
+"compareAtPrice": "795.00",
 "sku": "OEP-737996857"
 }
 ]
@@ -7765,6 +7993,7 @@
 {
 "legacyResourceId": "46298218332217",
 "price": "645.00",
+"compareAtPrice": "745.00",
 "sku": "OEP-218332217"
 }
 ]
@@ -7799,6 +8028,7 @@
 {
 "legacyResourceId": "46298196508729",
 "price": "645.00",
+"compareAtPrice": "745.00",
 "sku": "OEP-196508729"
 }
 ]
@@ -7833,6 +8063,7 @@
 {
 "legacyResourceId": "46297412075577",
 "price": "695.00",
+"compareAtPrice": "895.00",
 "sku": "OEP-412075577"
 }
 ]
@@ -7867,6 +8098,7 @@
 {
 "legacyResourceId": "31674207010873",
 "price": "698.00",
+"compareAtPrice": "776.00",
 "sku": "31693376979001"
 }
 ]
@@ -7901,6 +8133,7 @@
 {
 "legacyResourceId": "39347471319097",
 "price": "698.00",
+"compareAtPrice": "776.00",
 "sku": "39347471319097"
 }
 ]
@@ -7935,6 +8168,7 @@
 {
 "legacyResourceId": "46297813712953",
 "price": "720.00",
+"compareAtPrice": "1020.00",
 "sku": "OEP-813712953"
 }
 ]
@@ -7969,6 +8203,7 @@
 {
 "legacyResourceId": "46297949077561",
 "price": "720.00",
+"compareAtPrice": "1020.00",
 "sku": "OEP-949077561"
 }
 ]
@@ -8003,6 +8238,7 @@
 {
 "legacyResourceId": "46297896943673",
 "price": "720.00",
+"compareAtPrice": "1020.00",
 "sku": "OEP-896943673"
 }
 ]
@@ -8037,6 +8273,7 @@
 {
 "legacyResourceId": "46297674842169",
 "price": "720.00",
+"compareAtPrice": "1020.00",
 "sku": "OEP-674842169"
 }
 ]
@@ -8071,6 +8308,7 @@
 {
 "legacyResourceId": "45609339682873",
 "price": "745.00",
+"compareAtPrice": "845.00",
 "sku": "OEP-339682873"
 }
 ]
@@ -8105,6 +8343,7 @@
 {
 "legacyResourceId": "45955761012793",
 "price": "745.00",
+"compareAtPrice": "1000.00",
 "sku": "OEP-761012793"
 }
 ]
@@ -8139,6 +8378,7 @@
 {
 "legacyResourceId": "46297645154361",
 "price": "745.00",
+"compareAtPrice": "845.00",
 "sku": "OEP-645154361"
 }
 ]
@@ -8173,6 +8413,7 @@
 {
 "legacyResourceId": "46279369982009",
 "price": "795.00",
+"compareAtPrice": "895.00",
 "sku": "OEP-369982009"
 }
 ]
@@ -8207,6 +8448,7 @@
 {
 "legacyResourceId": "45609301966905",
 "price": "795.00",
+"compareAtPrice": "895.00",
 "sku": "OEP-301966905"
 }
 ]
@@ -8241,6 +8483,7 @@
 {
 "legacyResourceId": "46286642184249",
 "price": "795.00",
+"compareAtPrice": "895.00",
 "sku": "OEP-642184249"
 }
 ]
@@ -8275,6 +8518,7 @@
 {
 "legacyResourceId": "46282933665849",
 "price": "795.00",
+"compareAtPrice": "995.00",
 "sku": "OEP-933665849"
 }
 ]
@@ -8309,6 +8553,7 @@
 {
 "legacyResourceId": "46283464179769",
 "price": "795.00",
+"compareAtPrice": "995.00",
 "sku": "OEP-464179769"
 }
 ]
@@ -8343,6 +8588,7 @@
 {
 "legacyResourceId": "46283597512761",
 "price": "795.00",
+"compareAtPrice": "995.00",
 "sku": "OEP-597512761"
 }
 ]
@@ -8377,6 +8623,7 @@
 {
 "legacyResourceId": "46286282522681",
 "price": "795.00",
+"compareAtPrice": "995.00",
 "sku": "OEP-282522681"
 }
 ]
@@ -8411,6 +8658,7 @@
 {
 "legacyResourceId": "46279388889145",
 "price": "795.00",
+"compareAtPrice": "995.00",
 "sku": "OEP-388889145"
 }
 ]
@@ -8445,6 +8693,7 @@
 {
 "legacyResourceId": "46297919684665",
 "price": "795.00",
+"compareAtPrice": "995.00",
 "sku": "OEP-919684665"
 }
 ]
@@ -8479,6 +8728,7 @@
 {
 "legacyResourceId": "46297766297657",
 "price": "795.00",
+"compareAtPrice": "995.00",
 "sku": "OEP-766297657"
 }
 ]
@@ -8513,6 +8763,7 @@
 {
 "legacyResourceId": "46286866907193",
 "price": "845.00",
+"compareAtPrice": "1045.00",
 "sku": "OEP-866907193"
 }
 ]
@@ -8547,6 +8798,7 @@
 {
 "legacyResourceId": "45609343418425",
 "price": "895.00",
+"compareAtPrice": "995.00",
 "sku": "OEP-343418425"
 }
 ]
@@ -8581,6 +8833,7 @@
 {
 "legacyResourceId": "45609367568441",
 "price": "895.00",
+"compareAtPrice": "995.00",
 "sku": "OEP-367568441"
 }
 ]
@@ -8615,6 +8868,7 @@
 {
 "legacyResourceId": "46286747762745",
 "price": "895.00",
+"compareAtPrice": "995.00",
 "sku": "OEP-747762745"
 }
 ]
@@ -8649,6 +8903,7 @@
 {
 "legacyResourceId": "46298216661049",
 "price": "945.00",
+"compareAtPrice": "1145.00",
 "sku": "OEP-216661049"
 }
 ]
@@ -8683,6 +8938,7 @@
 {
 "legacyResourceId": "46298194706489",
 "price": "945.00",
+"compareAtPrice": "1145.00",
 "sku": "OEP-194706489"
 }
 ]
@@ -8717,6 +8973,7 @@
 {
 "legacyResourceId": "46298037747769",
 "price": "945.00",
+"compareAtPrice": "1145.00",
 "sku": "OEP-037747769"
 }
 ]
@@ -8751,6 +9008,7 @@
 {
 "legacyResourceId": "46266905034809",
 "price": "990.00",
+"compareAtPrice": "1290.00",
 "sku": "OEP-905034809"
 }
 ]
@@ -8785,6 +9043,7 @@
 {
 "legacyResourceId": "46296636162105",
 "price": "995.00",
+"compareAtPrice": "1095.00",
 "sku": "OEP-636162105"
 }
 ]
@@ -8819,6 +9078,7 @@
 {
 "legacyResourceId": "46279297990713",
 "price": "995.00",
+"compareAtPrice": "1195.00",
 "sku": "OEP-297990713"
 }
 ]
@@ -8853,6 +9113,7 @@
 {
 "legacyResourceId": "46283380260921",
 "price": "995.00",
+"compareAtPrice": "1195.00",
 "sku": "OEP-380260921"
 }
 ]
@@ -8887,6 +9148,7 @@
 {
 "legacyResourceId": "46279421984825",
 "price": "1020.00",
+"compareAtPrice": "1320.00",
 "sku": "OEP-421984825"
 }
 ]
@@ -8921,6 +9183,7 @@
 {
 "legacyResourceId": "46297642795065",
 "price": "1045.00",
+"compareAtPrice": "1245.00",
 "sku": "OEP-642795065"
 }
 ]
@@ -8955,6 +9218,7 @@
 {
 "legacyResourceId": "46297914966073",
 "price": "1090.00",
+"compareAtPrice": "1390.00",
 "sku": "OEP-914966073"
 }
 ]
@@ -8989,6 +9253,7 @@
 {
 "legacyResourceId": "46297763938361",
 "price": "1090.00",
+"compareAtPrice": "1390.00",
 "sku": "OEP-763938361"
 }
 ]
@@ -9023,6 +9288,7 @@
 {
 "legacyResourceId": "46282682892345",
 "price": "1120.00",
+"compareAtPrice": "1420.00",
 "sku": "OEP-682892345"
 }
 ]
@@ -9057,6 +9323,7 @@
 {
 "legacyResourceId": "46127616032825",
 "price": "1120.00",
+"compareAtPrice": "1420.00",
 "sku": "OEP-616032825"
 }
 ]
@@ -9091,6 +9358,7 @@
 {
 "legacyResourceId": "46279291240505",
 "price": "1145.00",
+"compareAtPrice": "1245.00",
 "sku": "OEP-291240505"
 }
 ]
@@ -9125,6 +9393,7 @@
 {
 "legacyResourceId": "45609875046457",
 "price": "1145.00",
+"compareAtPrice": "1245.00",
 "sku": "OEP-875046457"
 }
 ]
@@ -9159,6 +9428,7 @@
 {
 "legacyResourceId": "46286930182201",
 "price": "1145.00",
+"compareAtPrice": "1245.00",
 "sku": "OEP-930182201"
 }
 ]
@@ -9193,6 +9463,7 @@
 {
 "legacyResourceId": "46297353027641",
 "price": "1145.00",
+"compareAtPrice": "1245.00",
 "sku": "OEP-353027641"
 }
 ]
@@ -9227,6 +9498,7 @@
 {
 "legacyResourceId": "46279411925049",
 "price": "1195.00",
+"compareAtPrice": "1295.00",
 "sku": "OEP-411925049"
 }
 ]
@@ -9261,6 +9533,7 @@
 {
 "legacyResourceId": "45609273753657",
 "price": "1195.00",
+"compareAtPrice": "1395.00",
 "sku": "OEP-273753657"
 }
 ]
@@ -9295,6 +9568,7 @@
 {
 "legacyResourceId": "46283051302969",
 "price": "1195.00",
+"compareAtPrice": "1395.00",
 "sku": "OEP-051302969"
 }
 ]
@@ -9329,6 +9603,7 @@
 {
 "legacyResourceId": "46283310825529",
 "price": "1195.00",
+"compareAtPrice": "1295.00",
 "sku": "OEP-310825529"
 }
 ]
@@ -9363,6 +9638,7 @@
 {
 "legacyResourceId": "46279369621561",
 "price": "1195.00",
+"compareAtPrice": "1395.00",
 "sku": "OEP-369621561"
 }
 ]
@@ -9397,6 +9673,7 @@
 {
 "legacyResourceId": "46440293695545",
 "price": "1195.00",
+"compareAtPrice": "1295.00",
 "sku": "OEP-293695545"
 }
 ]
@@ -9431,6 +9708,7 @@
 {
 "legacyResourceId": "46265490341945",
 "price": "1240.00",
+"compareAtPrice": "1540.00",
 "sku": "OEP-490341945"
 }
 ]
@@ -9465,6 +9743,7 @@
 {
 "legacyResourceId": "46265497813049",
 "price": "1240.00",
+"compareAtPrice": "1540.00",
 "sku": "OEP-497813049"
 }
 ]
@@ -9499,6 +9778,7 @@
 {
 "legacyResourceId": "46265499549753",
 "price": "1240.00",
+"compareAtPrice": "1540.00",
 "sku": "OEP-499549753"
 }
 ]
@@ -9533,6 +9813,7 @@
 {
 "legacyResourceId": "45609340272697",
 "price": "1295.00",
+"compareAtPrice": "1395.00",
 "sku": "OEP-340272697"
 }
 ]
@@ -9567,6 +9848,7 @@
 {
 "legacyResourceId": "46286642839609",
 "price": "1295.00",
+"compareAtPrice": "1495.00",
 "sku": "OEP-642839609"
 }
 ]
@@ -9601,6 +9883,7 @@
 {
 "legacyResourceId": "45937884299321",
 "price": "1320.00",
+"compareAtPrice": "1620.00",
 "sku": "OEP-884299321"
 }
 ]
@@ -9635,6 +9918,7 @@
 {
 "legacyResourceId": "45892327833657",
 "price": "1320.00",
+"compareAtPrice": "1620.00",
 "sku": "OEP-327833657"
 }
 ]
@@ -9669,6 +9953,7 @@
 {
 "legacyResourceId": "45938046304313",
 "price": "1320.00",
+"compareAtPrice": "1620.00",
 "sku": "OEP-046304313"
 }
 ]
@@ -9703,6 +9988,7 @@
 {
 "legacyResourceId": "45938090016825",
 "price": "1320.00",
+"compareAtPrice": "1620.00",
 "sku": "OEP-090016825"
 }
 ]
@@ -9737,6 +10023,7 @@
 {
 "legacyResourceId": "45938095161401",
 "price": "1320.00",
+"compareAtPrice": "1620.00",
 "sku": "OEP-095161401"
 }
 ]
@@ -9771,6 +10058,7 @@
 {
 "legacyResourceId": "46267801894969",
 "price": "1340.00",
+"compareAtPrice": "1640.00",
 "sku": "OEP-801894969"
 }
 ]
@@ -9805,6 +10093,7 @@
 {
 "legacyResourceId": "45609302294585",
 "price": "1345.00",
+"compareAtPrice": "1445.00",
 "sku": "OEP-302294585"
 }
 ]
@@ -9839,6 +10128,7 @@
 {
 "legacyResourceId": "45938107777081",
 "price": "1370.00",
+"compareAtPrice": "1670.00",
 "sku": "OEP-107777081"
 }
 ]
@@ -9873,6 +10163,7 @@
 {
 "legacyResourceId": "45610803298361",
 "price": "1395.00",
+"compareAtPrice": "1495.00",
 "sku": "OEP-803298361"
 }
 ]
@@ -9907,6 +10198,7 @@
 {
 "legacyResourceId": "46286744649785",
 "price": "1395.00",
+"compareAtPrice": "1595.00",
 "sku": "OEP-744649785"
 }
 ]
@@ -9941,6 +10233,7 @@
 {
 "legacyResourceId": "45937877286969",
 "price": "1520.00",
+"compareAtPrice": "1820.00",
 "sku": "OEP-877286969"
 }
 ]
@@ -9975,6 +10268,7 @@
 {
 "legacyResourceId": "46283369906233",
 "price": "1520.00",
+"compareAtPrice": "1820.00",
 "sku": "OEP-369906233"
 }
 ]
@@ -10009,6 +10303,7 @@
 {
 "legacyResourceId": "45732777984057",
 "price": "1545.00",
+"compareAtPrice": "1945.00",
 "sku": "OEP-777984057"
 }
 ]
@@ -10043,6 +10338,7 @@
 {
 "legacyResourceId": "46283298537529",
 "price": "1595.00",
+"compareAtPrice": "1795.00",
 "sku": "OEP-298537529"
 }
 ]
@@ -10077,6 +10373,7 @@
 {
 "legacyResourceId": "46296401674297",
 "price": "1595.00",
+"compareAtPrice": "1795.00",
 "sku": "OEP-401674297"
 }
 ]
@@ -10111,6 +10408,7 @@
 {
 "legacyResourceId": "45732782669881",
 "price": "1645.00",
+"compareAtPrice": "2045.00",
 "sku": "OEP-782669881"
 }
 ]
@@ -10145,6 +10443,7 @@
 {
 "legacyResourceId": "45732830642233",
 "price": "1645.00",
+"compareAtPrice": "2045.00",
 "sku": "OEP-830642233"
 }
 ]
@@ -10179,6 +10478,7 @@
 {
 "legacyResourceId": "46283042521145",
 "price": "1695.00",
+"compareAtPrice": "1895.00",
 "sku": "OEP-042521145"
 }
 ]
@@ -10213,6 +10513,7 @@
 {
 "legacyResourceId": "51347035291705",
 "price": "1695.00",
+"compareAtPrice": "1895.00",
 "sku": "OEP-564981817"
 }
 ]
@@ -10247,6 +10548,7 @@
 {
 "legacyResourceId": "45937881579577",
 "price": "1720.00",
+"compareAtPrice": "2020.00",
 "sku": "OEP-881579577"
 }
 ]
@@ -10281,6 +10583,7 @@
 {
 "legacyResourceId": "46279290683449",
 "price": "1795.00",
+"compareAtPrice": "1995.00",
 "sku": "OEP-290683449"
 }
 ]
@@ -10315,6 +10618,7 @@
 {
 "legacyResourceId": "45938101780537",
 "price": "1820.00",
+"compareAtPrice": "2120.00",
 "sku": "OEP-101780537"
 }
 ]
@@ -10349,6 +10653,7 @@
 {
 "legacyResourceId": "46279412678713",
 "price": "1845.00",
+"compareAtPrice": "2045.00",
 "sku": "OEP-412678713"
 }
 ]
@@ -10383,6 +10688,7 @@
 {
 "legacyResourceId": "46286925234233",
 "price": "1845.00",
+"compareAtPrice": "2045.00",
 "sku": "OEP-925234233"
 }
 ]
@@ -10417,6 +10723,7 @@
 {
 "legacyResourceId": "46297340510265",
 "price": "1845.00",
+"compareAtPrice": "2045.00",
 "sku": "OEP-340510265"
 }
 ]
@@ -10451,6 +10758,7 @@
 {
 "legacyResourceId": "45732721590329",
 "price": "1845.00",
+"compareAtPrice": "2245.00",
 "sku": "OEP-721590329"
 }
 ]
@@ -10485,6 +10793,7 @@
 {
 "legacyResourceId": "45732787257401",
 "price": "1845.00",
+"compareAtPrice": "2245.00",
 "sku": "OEP-787257401"
 }
 ]
@@ -10519,6 +10828,7 @@
 {
 "legacyResourceId": "45732810752057",
 "price": "1845.00",
+"compareAtPrice": "2245.00",
 "sku": "OEP-810752057"
 }
 ]
@@ -10553,6 +10863,7 @@
 {
 "legacyResourceId": "45732843421753",
 "price": "1845.00",
+"compareAtPrice": "2245.00",
 "sku": "OEP-843421753"
 }
 ]
@@ -10587,6 +10898,7 @@
 {
 "legacyResourceId": "45732853743673",
 "price": "1845.00",
+"compareAtPrice": "2245.00",
 "sku": "OEP-853743673"
 }
 ]
@@ -10621,6 +10933,7 @@
 {
 "legacyResourceId": "46286085161017",
 "price": "1895.00",
+"compareAtPrice": "1995.00",
 "sku": "OEP-085161017"
 }
 ]
@@ -10655,6 +10968,7 @@
 {
 "legacyResourceId": "45732904992825",
 "price": "1895.00",
+"compareAtPrice": "2295.00",
 "sku": "OEP-904992825"
 }
 ]
@@ -10689,6 +11003,7 @@
 {
 "legacyResourceId": "45938104664121",
 "price": "1920.00",
+"compareAtPrice": "2220.00",
 "sku": "OEP-104664121"
 }
 ]
@@ -10723,6 +11038,7 @@
 {
 "legacyResourceId": "45732676173881",
 "price": "2045.00",
+"compareAtPrice": "2445.00",
 "sku": "OEP-676173881"
 }
 ]
@@ -10757,6 +11073,7 @@
 {
 "legacyResourceId": "45732800921657",
 "price": "2045.00",
+"compareAtPrice": "2445.00",
 "sku": "OEP-800921657"
 }
 ]
@@ -10791,6 +11108,7 @@
 {
 "legacyResourceId": "46440926314553",
 "price": "2090.00",
+"compareAtPrice": "2390.00",
 "sku": "OEP-926314553"
 }
 ]
@@ -10825,6 +11143,7 @@
 {
 "legacyResourceId": "46240358793273",
 "price": "2099.00",
+"compareAtPrice": "2305.00",
 "sku": "OEP-358793273"
 }
 ]
@@ -10859,6 +11178,7 @@
 {
 "legacyResourceId": "45938044272697",
 "price": "2120.00",
+"compareAtPrice": "2420.00",
 "sku": "OEP-044272697"
 }
 ]
@@ -10893,6 +11213,7 @@
 {
 "legacyResourceId": "45938108923961",
 "price": "2120.00",
+"compareAtPrice": "2420.00",
 "sku": "OEP-108923961"
 }
 ]
@@ -10927,6 +11248,7 @@
 {
 "legacyResourceId": "45938042077241",
 "price": "2220.00",
+"compareAtPrice": "2520.00",
 "sku": "OEP-042077241"
 }
 ]
@@ -10961,6 +11283,7 @@
 {
 "legacyResourceId": "45732712185913",
 "price": "2245.00",
+"compareAtPrice": "2645.00",
 "sku": "OEP-712185913"
 }
 ]
@@ -10995,6 +11318,7 @@
 {
 "legacyResourceId": "45733537808441",
 "price": "2245.00",
+"compareAtPrice": "2745.00",
 "sku": "OEP-537808441"
 }
 ]
@@ -11029,6 +11353,7 @@
 {
 "legacyResourceId": "45937876205625",
 "price": "2320.00",
+"compareAtPrice": "2620.00",
 "sku": "OEP-876205625"
 }
 ]
@@ -11063,6 +11388,7 @@
 {
 "legacyResourceId": "45732860952633",
 "price": "2345.00",
+"compareAtPrice": "2745.00",
 "sku": "OEP-860952633"
 }
 ]
@@ -11097,6 +11423,7 @@
 {
 "legacyResourceId": "45733550948409",
 "price": "2345.00",
+"compareAtPrice": "2845.00",
 "sku": "OEP-550948409"
 }
 ]
@@ -11131,6 +11458,7 @@
 {
 "legacyResourceId": "45733604360249",
 "price": "2345.00",
+"compareAtPrice": "2845.00",
 "sku": "OEP-604360249"
 }
 ]
@@ -11165,6 +11493,7 @@
 {
 "legacyResourceId": "45937885642809",
 "price": "2370.00",
+"compareAtPrice": "2670.00",
 "sku": "OEP-885642809"
 }
 ]
@@ -11199,6 +11528,7 @@
 {
 "legacyResourceId": "46286934474809",
 "price": "2370.00",
+"compareAtPrice": "2670.00",
 "sku": "OEP-934474809"
 }
 ]
@@ -11233,6 +11563,7 @@
 {
 "legacyResourceId": "46296944148537",
 "price": "2370.00",
+"compareAtPrice": "2570.00",
 "sku": "OEP-944148537"
 }
 ]
@@ -11267,6 +11598,7 @@
 {
 "legacyResourceId": "45732862951481",
 "price": "2445.00",
+"compareAtPrice": "2845.00",
 "sku": "OEP-862951481"
 }
 ]
@@ -11301,6 +11633,7 @@
 {
 "legacyResourceId": "46441332015161",
 "price": "2515.00",
+"compareAtPrice": "2915.00",
 "sku": "OEP-332015161"
 }
 ]
@@ -11335,6 +11668,7 @@
 {
 "legacyResourceId": "45733466898489",
 "price": "2545.00",
+"compareAtPrice": "3045.00",
 "sku": "OEP-466898489"
 }
 ]
@@ -11369,6 +11703,7 @@
 {
 "legacyResourceId": "45733560156217",
 "price": "2545.00",
+"compareAtPrice": "3045.00",
 "sku": "OEP-560156217"
 }
 ]
@@ -11403,6 +11738,7 @@
 {
 "legacyResourceId": "45733591187513",
 "price": "2545.00",
+"compareAtPrice": "3045.00",
 "sku": "OEP-591187513"
 }
 ]
@@ -11437,6 +11773,7 @@
 {
 "legacyResourceId": "45733616844857",
 "price": "2545.00",
+"compareAtPrice": "3045.00",
 "sku": "OEP-616844857"
 }
 ]
@@ -11471,6 +11808,7 @@
 {
 "legacyResourceId": "45733641617465",
 "price": "2545.00",
+"compareAtPrice": "3045.00",
 "sku": "OEP-641617465"
 }
 ]
@@ -11505,6 +11843,7 @@
 {
 "legacyResourceId": "45609597468729",
 "price": "2595.00",
+"compareAtPrice": "2695.00",
 "sku": "OEP-597468729"
 }
 ]
@@ -11539,6 +11878,7 @@
 {
 "legacyResourceId": "45735426916409",
 "price": "2595.00",
+"compareAtPrice": "3095.00",
 "sku": "OEP-426916409"
 }
 ]
@@ -11573,6 +11913,7 @@
 {
 "legacyResourceId": "45732792795193",
 "price": "2645.00",
+"compareAtPrice": "3045.00",
 "sku": "OEP-792795193"
 }
 ]
@@ -11607,6 +11948,7 @@
 {
 "legacyResourceId": "45732915675193",
 "price": "2645.00",
+"compareAtPrice": "3045.00",
 "sku": "OEP-915675193"
 }
 ]
@@ -11641,6 +11983,7 @@
 {
 "legacyResourceId": "46286083555385",
 "price": "2695.00",
+"compareAtPrice": "2895.00",
 "sku": "OEP-083555385"
 }
 ]
@@ -11675,6 +12018,7 @@
 {
 "legacyResourceId": "45732709007417",
 "price": "2745.00",
+"compareAtPrice": "3245.00",
 "sku": "OEP-709007417"
 }
 ]
@@ -11709,6 +12053,7 @@
 {
 "legacyResourceId": "45732791681081",
 "price": "2745.00",
+"compareAtPrice": "3145.00",
 "sku": "OEP-791681081"
 }
 ]
@@ -11743,6 +12088,7 @@
 {
 "legacyResourceId": "45733585158201",
 "price": "2745.00",
+"compareAtPrice": "3245.00",
 "sku": "OEP-585158201"
 }
 ]
@@ -11777,6 +12123,7 @@
 {
 "legacyResourceId": "45732683546681",
 "price": "2845.00",
+"compareAtPrice": "3245.00",
 "sku": "OEP-683546681"
 }
 ]
@@ -11811,6 +12158,7 @@
 {
 "legacyResourceId": "46240369475641",
 "price": "2849.00",
+"compareAtPrice": "3150.00",
 "sku": "OEP-369475641"
 }
 ]
@@ -11845,6 +12193,7 @@
 {
 "legacyResourceId": "45732739907641",
 "price": "2895.00",
+"compareAtPrice": "3295.00",
 "sku": "OEP-739907641"
 }
 ]
@@ -11879,6 +12228,7 @@
 {
 "legacyResourceId": "45732910563385",
 "price": "2895.00",
+"compareAtPrice": "3295.00",
 "sku": "OEP-910563385"
 }
 ]
@@ -11913,6 +12263,7 @@
 {
 "legacyResourceId": "45732917870649",
 "price": "2895.00",
+"compareAtPrice": "3295.00",
 "sku": "OEP-917870649"
 }
 ]
@@ -11947,6 +12298,7 @@
 {
 "legacyResourceId": "45733379604537",
 "price": "2945.00",
+"compareAtPrice": "3445.00",
 "sku": "OEP-379604537"
 }
 ]
@@ -11981,6 +12333,7 @@
 {
 "legacyResourceId": "45733661737017",
 "price": "3045.00",
+"compareAtPrice": "3545.00",
 "sku": "OEP-661737017"
 }
 ]
@@ -12015,6 +12368,7 @@
 {
 "legacyResourceId": "45733685559353",
 "price": "3145.00",
+"compareAtPrice": "3645.00",
 "sku": "OEP-685559353"
 }
 ]
@@ -12049,6 +12403,7 @@
 {
 "legacyResourceId": "46444301877305",
 "price": "3155.00",
+"compareAtPrice": "3655.00",
 "sku": "OEP-301877305"
 }
 ]
@@ -12083,6 +12438,7 @@
 {
 "legacyResourceId": "46286122582073",
 "price": "3220.00",
+"compareAtPrice": "3520.00",
 "sku": "OEP-122582073"
 }
 ]
@@ -12117,6 +12473,7 @@
 {
 "legacyResourceId": "45333131165753",
 "price": "3244.00",
+"compareAtPrice": "3544.00",
 "sku": "OEP-131165753"
 }
 ]
@@ -12151,6 +12508,7 @@
 {
 "legacyResourceId": "45733576605753",
 "price": "3345.00",
+"compareAtPrice": "3845.00",
 "sku": "OEP-576605753"
 }
 ]
@@ -12185,6 +12543,7 @@
 {
 "legacyResourceId": "45735463878713",
 "price": "3345.00",
+"compareAtPrice": "3845.00",
 "sku": "OEP-463878713"
 }
 ]
@@ -12219,6 +12578,7 @@
 {
 "legacyResourceId": "45733568643129",
 "price": "3445.00",
+"compareAtPrice": "3945.00",
 "sku": "OEP-568643129"
 }
 ]
@@ -12253,6 +12613,7 @@
 {
 "legacyResourceId": "45732711596089",
 "price": "3545.00",
+"compareAtPrice": "4045.00",
 "sku": "OEP-711596089"
 }
 ]
@@ -12287,6 +12648,7 @@
 {
 "legacyResourceId": "45733506187321",
 "price": "3595.00",
+"compareAtPrice": "4095.00",
 "sku": "OEP-506187321"
 }
 ]
@@ -12321,6 +12683,7 @@
 {
 "legacyResourceId": "45735432454201",
 "price": "3595.00",
+"compareAtPrice": "4095.00",
 "sku": "OEP-432454201"
 }
 ]
@@ -12355,6 +12718,7 @@
 {
 "legacyResourceId": "45735469875257",
 "price": "3595.00",
+"compareAtPrice": "4095.00",
 "sku": "OEP-469875257"
 }
 ]
@@ -12389,6 +12753,7 @@
 {
 "legacyResourceId": "45333192441913",
 "price": "3669.00",
+"compareAtPrice": "4070.00",
 "sku": "OEP-192441913"
 }
 ]
@@ -12423,6 +12788,7 @@
 {
 "legacyResourceId": "45732845322297",
 "price": "3745.00",
+"compareAtPrice": "4145.00",
 "sku": "OEP-845322297"
 }
 ]
@@ -12457,6 +12823,7 @@
 {
 "legacyResourceId": "46435739041849",
 "price": "4269.00",
+"compareAtPrice": "4770.00",
 "sku": "OEP-739041849"
 }
 ]
@@ -12491,6 +12858,7 @@
 {
 "legacyResourceId": "45733625987129",
 "price": "4445.00",
+"compareAtPrice": "4945.00",
 "sku": "OEP-625987129"
 }
 ]
