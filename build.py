@@ -207,7 +207,7 @@ def wordmark(tag="a"):
 
 def shelf_ui():
     return f"""<button class="pill" id="shelfBtn" type="button" aria-expanded="false" aria-controls="shelfDD">My Shelf <span class="n" id="shelfN">0</span></button>
-<div class="shelfdd" id="shelfDD"><ul id="shelfItems"></ul><p id="shelfMsg">Your shelf is empty. Add a package and check out here.</p><a class="btn" id="checkout" href="https://1examprep.com/cart">Go to cart</a></div>"""
+<div class="shelfdd" id="shelfDD"><ul id="shelfItems"></ul><div class="smsg" id="shelfMsg">Your shelf is empty. Add a package and check out here.</div><a class="btn" id="checkout" href="https://1examprep.com/cart">Go to cart</a></div>"""
 
 
 def header(active=""):
@@ -283,6 +283,13 @@ ORG = {"@type": "Organization", "@id": SITE + "/#org", "name": BRAND, "url": SIT
        "telephone": PHONE_TEL, "email": EMAIL, "parentOrganization": {"@type": "Organization", "name": "1 Exam Prep", "url": "https://1examprep.com"},
        "areaServed": {"@type": "State", "name": "Louisiana"},
        "knowsAbout": ["Louisiana State Licensing Board for Contractors", "Louisiana Business and Law exam", "PSI contractor exams", "NASCLA exams", "New Orleans ICC exams"]}
+if [v for v in CFG.get("social", {}).values() if v]:
+    ORG["sameAs"] = [v for v in CFG["social"].values() if v]
+if CFG.get("hours"):
+    # e.g. [{"days": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "08:00", "closes": "17:00"}]
+    spec = [{"@type": "OpeningHoursSpecification", "dayOfWeek": h["days"], "opens": h["opens"], "closes": h["closes"]} for h in CFG["hours"]]
+    ORG["contactPoint"] = {"@type": "ContactPoint", "contactType": "customer service", "telephone": PHONE_TEL, "email": EMAIL,
+                           "areaServed": "US-LA", "availableLanguage": "English", "hoursAvailable": spec}
 PUBLISHER = {"@type": "Organization", "@id": SITE + "/#org", "name": BRAND, "url": SITE + "/"}
 
 
@@ -298,11 +305,11 @@ def route_card(step=None):
     steps = [("/how-to-get-licensed/", "Read the Louisiana license guide"), ("/licenses/", "Pick your classification"),
              (None, "Choose a package and add it to your shelf"), ("https://1examprep.com/cart", "Check out at 1examprep.com")]
     lis = "".join(f'<li>{"<a href=" + chr(34) + u + chr(34) + ">" + t + "</a>" if u else t}</li>' for u, t in steps)
-    return f'<div class="route"><h2>Your route to a license</h2><ol>{lis}</ol></div>'
+    return f'<div class="route"><h3 class="ct">Your route to a license</h3><ol>{lis}</ol></div>'
 
 
 def help_card():
-    return f'<div class="card help"><h2>Need a hand choosing?</h2><p>Call <a href="tel:{PHONE_TEL}">{PHONE}</a> or email <a href="mailto:{EMAIL}">{EMAIL}</a>. We match the package to your bulletin.</p><p><a href="/contact/">Send us a message</a></p></div>'
+    return f'<div class="card help"><h3 class="ct">Need a hand choosing?</h3><p>Call <a href="tel:{PHONE_TEL}">{PHONE}</a> or email <a href="mailto:{EMAIL}">{EMAIL}</a>. We match the package to your bulletin.</p><p><a href="/contact/">Send us a message</a></p></div>'
 
 
 def relativize(path, content):
@@ -335,6 +342,15 @@ def collection_links(content):
     return CLASS_LINK.sub(lambda m: f'href="/collections/{m.group(1)}/{m.group(2) or ""}"', content)
 
 
+def main_wrap(content):
+    """One <main> per page that holds the H1: the page head (or home hero) plus the content column and its sidebar.
+    The content column itself becomes div.maincol, which keeps the skip link target #content."""
+    content = content.replace('<main id="content" class="', '<div id="content" class="maincol ').replace('<main id="content"', '<div id="content" class="maincol"').replace("</main>", "</div>")
+    start = content.index("</header>\n") + len("</header>\n") if "</header>\n" in content else content.index("Skip to content</a>\n") + len("Skip to content</a>\n")
+    end = content.index('<footer class="foot">')
+    return content[:start] + "<main>\n" + content[start:end] + "</main>\n" + content[end:]
+
+
 def write(path, content, sitemap=True, priority="0.6"):
     fp = os.path.join(OUT, path.strip("/"), "index.html") if not path.endswith(".html") else os.path.join(OUT, path.strip("/"))
     os.makedirs(os.path.dirname(fp) or ".", exist_ok=True)
@@ -343,7 +359,7 @@ def write(path, content, sitemap=True, priority="0.6"):
         k = sum(map(ord, path)) % max(1, len(feat))
         pick = (feat[k:] + feat[:k])[:3]
         content = re.sub(r'(<div class="phead"><div>.*?</div></div>)(</div>)?(<div class="layout">)', lambda m: m.group(1) + fan(pick) + (m.group(2) or "") + m.group(3), content, count=1, flags=re.S)
-    open(fp, "w").write(relativize(path, heading_ids(collection_links(content))))
+    open(fp, "w").write(relativize(path, heading_ids(collection_links(main_wrap(content)))))
     WRITTEN.append(os.path.relpath(fp, OUT))
     if sitemap:
         SITEMAP.append((path, priority))
@@ -380,6 +396,16 @@ def thumb(c, size=44):
 def fan(items, cls="fan"):
     imgs = "".join(f'<img src="{e(x["img"])}&width=420" alt="{e(x["alt"])}" width="180" height="180" loading="lazy">' for x in items if x.get("img"))
     return f'<div class="{cls}">{imgs}</div>' if imgs else ""
+
+
+GENERAL_POSTS = ["how-to-get-a-louisiana-contractor-license", "louisiana-business-and-law-exam-guide", "how-to-read-your-psi-candidate-bulletin"]
+
+
+def posts_for(c, n=3):
+    """Blog guides that cover a license, then the general guides, so every license and package page links into the cluster."""
+    own = [p for p in POSTS if c in p.get("classes", [])]
+    rest = [p for slug in GENERAL_POSTS for p in POSTS if p["slug"] == slug and p not in own]
+    return (own + rest)[:n]
 
 
 def post_imgs(post, n=3):
@@ -639,10 +665,13 @@ def class_page(c):
     faq = class_faq(c, items)
     cov = f'<section>{h2(f"What does the {short} classification cover?" if is_lslbc else f"What is the {short} license?")}<p>{e(name)} covers {e(d["scope"])}. {license_sentence(c)}</p></section>'
     how = f'<section>{h2(f"How do you get licensed for {short}?")}<p>The usual order for {e(short)}, with each step linked from the <a href="/how-to-get-licensed/">license guide</a>:</p>{steps}</section>'
-    main = (f'<main id="content"><section><p class="lead">{lead}</p>{takeaways(tk)}</section>{cov}{how}{exam_section(c)}{cmp}{listing}'
+    gp = posts_for(c, 3)
+    guides = (f'<section>{h2(f"Which guides cover the {short} exam?")}<p>Longer guides from the blog that explain the {e(short)} exam, the license steps and how to study. '
+              f'Each one links back here and to the packages it recommends.</p><ul class="posts">' + "".join(post_li(x, "g-" + x["slug"][:40]) for x in gp) + "</ul></section>") if gp else ""
+    main = (f'<main id="content"><section><p class="lead">{lead}</p>{takeaways(tk)}</section>{cov}{how}{exam_section(c)}{cmp}{listing}{guides}'
             f'{faq_html(faq, f"What do people ask about {short}?")}{related}{sources_html(srcs)}</main>')
     facts_rows = [("Code", d["code"]), ("License", d["lic"]), ("Tested by", d["test"]), ("Packages", str(len(items))), ("Price range", f"{money(lo)} to {money(hi)}")]
-    side = ('<aside class="side"><div class="card"><h2>At a glance</h2><dl class="facts">' + "".join(f"<div><dt>{e(k)}</dt><dd>{e(v)}</dd></div>" for k, v in facts_rows) +
+    side = ('<aside class="side"><div class="card"><h3 class="ct">At a glance</h3><dl class="facts">' + "".join(f"<div><dt>{e(k)}</dt><dd>{e(v)}</dd></div>" for k, v in facts_rows) +
             f'</dl><a class="btn" style="width:100%;justify-content:center;margin-top:14px" href="#packages">See the packages</a></div>{route_card()}{help_card()}</aside>')
     title = fit(f"Louisiana {short} Exam Prep" if g not in ("nola", "codes", "setup", "electrician") else f"{short} Exam Prep")
     if g == "setup":
@@ -664,7 +693,9 @@ def product_page(p):
     c = p["cls"]
     d = C[c]
     short = d["short"]
-    sib = [x for x in by_class[c] if x is not p]
+    allc = by_class[c]
+    k = allc.index(p)
+    sib = [allc[(k + i) % len(allc)] for i in range(1, len(allc))]  # next packages in the license, wrapping, so every package is linked from its neighbours
     path = p["url"]
     ship_txt = ("ships free by USPS Media Mail, usually in 2 to 8 business days" if p["ship"] else "arrives by email, usually the same or next business day")
     if p["ship"] and re.search(r"rental|ultimate|1 package", p["title"], re.I):
@@ -686,7 +717,11 @@ def product_page(p):
              f'{" (LSLBC classification " + e(d["code"]) + ")" if d["group"] in ("major", "sub", "specialty", "residential") else ""}. '
              f'Exam facts, the license steps and every other package for the classification are on the <a href="{cls_url(c)}">{e(short)} license page</a>, '
              f'and the whole process is in the <a href="/how-to-get-licensed/">Louisiana license guide</a>.</p>{old}</section>')
-    deliver = (f'<section>{h2("How do ordering and delivery work?")}<p>Press Buy now to go straight to checkout at 1examprep.com with this item in the cart. '
+    gl = ", ".join(f'<a href="/blog/{x["slug"]}/">{e(x["title"])}</a>' for x in posts_for(c, 2))
+    steps_o = ('<ol class="steps"><li><span><b>Check your bulletin</b>Match the references and code edition to your PSI or ICC bulletin.</span></li>'
+               '<li><span><b>Buy now or add to your shelf</b>Buy now opens checkout with this item; the shelf collects several packages for one order.</span></li>'
+               '<li><span><b>Check out at 1examprep.com</b>Pay once; books ship and online access arrives by email.</span></li></ol>')
+    deliver = (f'<section>{h2("How do ordering and delivery work?")}{steps_o}<p>For study tips, read {gl}. Press Buy now to go straight to checkout at 1examprep.com with this item in the cart. '
                f'The order {ship_txt}. All sales are final under the 1 Exam Prep refund policy, so match the package to your bulletin first. '
                f'Questions before you order? Call {PHONE}.</p></section>')
     rows = "".join(f'<tr><td><a href="{x["url"]}">{e(x["tlabel"])}</a></td><td>{e(x["nice"][:80])}</td><td class="num">{money(x["price"])}</td></tr>' for x in sib[:7])
@@ -741,7 +776,8 @@ def licenses_page():
         if not cs:
             continue
         lab, bg = GROUPS[g][0], GROUPS[g][1]
-        lis = "".join(f'<li><a href="{cls_url(c)}">{thumb(c)}<b>{e(C[c]["name"])}</b> <span>{e(C[c]["code"])} · from {money(price_range(by_class[c])[0])}</span></a></li>' for c in cs)
+        one = lambda c: (f'<a class="onepk" href="{by_class[c][0]["url"]}">The {e(C[c]["short"])} package: {e(by_class[c][0]["tlabel"].lower())}, {money(by_class[c][0]["price"])}</a>' if len(by_class[c]) == 1 else "")
+        lis = "".join(f'<li><a href="{cls_url(c)}">{thumb(c)}<b>{e(C[c]["name"])}</b> <span>{e(C[c]["code"])} · from {money(price_range(by_class[c])[0])}</span></a>{one(c)}</li>' for c in cs)
         intro = license_sentence(cs[0])
         secs += f'<section class="lgroup" id="{g}">{h2(lab, g + "-list")}<p>{intro}</p><ul>{lis}</ul></section>'
     n = len(CLASS_LIST)
@@ -854,7 +890,7 @@ def home_page():
 </div>
 <div class="copy">
 <h1><span class="ln"><span>One Shelf for</span></span><span class="ln"><span>Every <button class="mini" id="mini" type="button" aria-label="Shuffle the shelf"><i id="miniI"></i></button> Louisiana License.</span></span></h1>
-<p class="sub">Study guides, code books and online courses for the LSLBC Business and Law test and every PSI trade exam in Louisiana.</p>
+<div class="sub">Study guides, code books and online courses for the LSLBC Business and Law test and every PSI trade exam in Louisiana.</div>
 <button class="btn" id="cta" type="button"><span id="ctaL">View the shelf</span> <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
 <div class="chips" id="hchips"></div>
 </div>
@@ -867,7 +903,7 @@ def home_page():
 </section>
 <div class="panel" id="panel" aria-live="polite"><img id="pImg" class="pimg" src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" alt="Package photo" width="96" height="96"><div class="k" id="pK"></div><div class="ttl" id="pT"></div><div class="by" id="pB"></div>
 <div class="meta"><div><small>Format</small><b id="pF"></b></div><div><small>Price</small><b id="pP"></b></div><div><small>Delivery</small><b id="pS"></b></div></div>
-<p class="note" id="pN"></p><div class="btns"><a class="btn" id="pBuy" href="https://1examprep.com/cart">Buy now</a><button class="btn ghost" id="pAdd" type="button" data-add data-v="" data-t="" data-p="0" data-c="" data-u="/">Add to shelf</button><button class="btn ghost" id="pRead" type="button">Look inside</button></div>
+<div class="note" id="pN"></div><div class="btns"><a class="btn" id="pBuy" href="https://1examprep.com/cart">Buy now</a><button class="btn ghost" id="pAdd" type="button" data-add data-v="" data-t="" data-p="0" data-c="" data-u="/">Add to shelf</button><button class="btn ghost" id="pRead" type="button">Look inside</button></div>
 <a class="more" id="pMore" href="/licenses/">Full package details</a></div>
 <button class="fctl fclose" id="fClose" type="button" aria-label="Close book"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
 <div class="fctl fnav"><button id="fPrev" type="button" aria-label="Previous book"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button><button id="fNext" type="button" aria-label="Next book"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button></div>
@@ -944,7 +980,7 @@ def guide_page():
     page = (head(fit("How to Get a Louisiana Contractor License", ""), desc, path, ld) + body_open() + header(path) + crumbs(bc) +
             f'<div class="wrap"><div class="phead"><div><div class="kicker">The license guide</div><h1>How to get a Louisiana contractor license</h1>'
             f'<div class="meta-line">8 steps · <time datetime="{UPDATED}">Updated {UPDATED_TEXT}</time></div></div></div>'
-            f'<div class="layout">{main}<aside class="side">{route_card()}<div class="card"><h2>Popular licenses</h2><ul class="related">' +
+            f'<div class="layout">{main}<aside class="side">{route_card()}<div class="card"><h3 class="ct">Popular licenses</h3><ul class="related">' +
             "".join(f'<li><a href="{cls_url(c)}">{thumb(c, 28)}{e(C[c]["short"])}</a></li>' for c in ["building-construction", "residential-construction", "electrical-statewide", "hvac-refrigeration", "mechanical-work", "business-and-law"]) +
             f'</ul></div>{help_card()}</aside></div></div>' + footer())
     write(path, page, priority="0.9")
@@ -1096,7 +1132,9 @@ def blog_pages():
         body = blogkit.render(p["body"])
         faq = p["faq"]
         tk = p["takeaways"]
-        rel = "".join(f'<li><a href="{u}">{e(t)}</a></li>' for t, u in p["links"])
+        linked = {u for t, u in p["links"]}
+        auto = [q for q in POSTS if q is not p and set(q.get("classes", [])) & set(p.get("classes", [])) and f"/blog/{q['slug']}/" not in linked][:3]
+        rel = "".join(f'<li><a href="{u}">{e(t)}</a></li>' for t, u in p["links"]) + "".join(f'<li><a href="/blog/{q["slug"]}/">{e(q["title"])}</a></li>' for q in auto)
         cls_box = ""
         if p.get("classes"):
             cards = "".join(pcard(x) for c in p["classes"] for x in [y for y in by_class.get(c, []) if not y["old"]][:3])

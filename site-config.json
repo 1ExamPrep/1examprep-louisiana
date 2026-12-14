@@ -22,6 +22,10 @@
   "launched": "2026-12-12",
   "featured": ["50933854470201", "50934887743545", "45899863719993", "45899903959097", "45937875681337", "45938043420729", "46283576344633", "46033170300985", "45872981540921", "45872987013177", "46297897304121", "46283539480633"],
   "featured_help": "Variant IDs of the 12 books in the home page orbit, in order.",
+  "social": {"google": "", "facebook": "", "instagram": "", "youtube": "", "linkedin": "", "x": ""},
+  "social_help": "Full URLs of the brand's profiles (Google Business Profile, Facebook, ...). Filled ones go into Organization sameAs.",
+  "hours": [],
+  "hours_help": "Phone and email support hours, e.g. [{\"days\": [\"Monday\",\"Tuesday\",\"Wednesday\",\"Thursday\",\"Friday\"], \"opens\": \"08:00\", \"closes\": \"17:00\"}]. Written into Organization contactPoint hoursAvailable.",
   "gtagId": "",
   "googleSiteVerification": ""
 }

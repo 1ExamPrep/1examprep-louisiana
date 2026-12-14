@@ -40,7 +40,7 @@ p{margin:0 0 14px}
 .shelfdd li a{text-decoration:none;flex:1}
 .shelfdd li b{white-space:nowrap}
 .shelfdd li button{border:0;background:none;cursor:pointer;color:var(--mute);font-size:18px;line-height:1;padding:4px}
-.shelfdd p{margin:0 0 12px;font-size:13px;color:var(--mute)}
+.shelfdd p,.shelfdd .smsg{margin:0 0 12px;font-size:13px;color:var(--mute)}
 .shelfdd .btn{width:100%;justify-content:center}
 .menu{display:none}
 @media (max-width:1080px){.nav{display:none}.phone{display:none}.menu{display:inline-flex}.nav.open{display:flex;position:absolute;top:72px;left:0;right:0;flex-direction:column;gap:0;background:var(--paper);border-bottom:1px solid var(--line);padding:8px 28px 16px}.nav.open a{padding:12px 0;border-bottom:1px solid var(--line)}}
@@ -60,10 +60,10 @@ p{margin:0 0 14px}
 .phead .cover{width:150px;height:200px;padding:16px}.phead .cover b{font-size:20px}
 /* layout with sidebar */
 .layout{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:56px;padding:40px 0 80px}
-.layout>main{max-width:760px}
+.layout>.maincol{max-width:760px}
 .side{position:sticky;top:96px;align-self:start;display:grid;gap:16px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px}
-.card h2{font-size:19px;margin:0 0 10px}
+.card h2,.card .ct{font-size:19px;margin:0 0 10px}
 .facts{margin:0;display:grid;gap:0}
 .facts div{display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px}
 .facts dt{color:var(--mute)}.facts dd{margin:0;font-weight:600;text-align:right}
@@ -73,13 +73,13 @@ p{margin:0 0 14px}
 .help a{font-weight:600}
 @media (max-width:980px){.layout{grid-template-columns:1fr;gap:28px}.side{position:static}.phead{grid-template-columns:1fr;gap:18px}.phead .cover{display:none}}
 /* body copy */
-main section{padding:30px 0;border-top:1px solid var(--line)}
-main section:first-of-type{border-top:0;padding-top:0}
+.maincol section{padding:30px 0;border-top:1px solid var(--line)}
+.maincol section:first-of-type{border-top:0;padding-top:0}
 .lead{font-size:19px;line-height:1.6}
 .takeaways{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 26px;margin:4px 0 30px}
 .takeaways h2{font-size:20px;margin:0 0 10px}
 .takeaways ul{margin:0;padding-left:20px}.takeaways li{margin:4px 0}
-main ul,main ol{padding-left:22px}main li{margin:5px 0}
+.maincol ul,.maincol ol{padding-left:22px}.maincol li{margin:5px 0}
 .steps{list-style:none;padding:0;counter-reset:s;display:grid;gap:0}
 .steps li{counter-increment:s;display:grid;grid-template-columns:44px 1fr;gap:12px;padding:14px 0;border-top:1px solid var(--line);margin:0}
 .steps li::before{content:counter(s,decimal-leading-zero);font:600 15px 'Familjen Grotesk';color:var(--bronze)}
@@ -100,7 +100,7 @@ td.num{white-space:nowrap;font-weight:600}
 .related li{margin:0}.related a{display:inline-block;padding:8px 14px;border:1px solid var(--line);border-radius:999px;text-decoration:none;font-size:14px;background:var(--card)}
 .related a:hover{border-color:var(--ink)}
 .route{background:var(--ink);color:#e9e4d8;border-radius:20px;padding:22px 24px}
-.route h2{color:#fff;font-size:19px}
+.route h2,.route .ct{color:#fff;font-size:19px;margin:0 0 10px}
 .route ol{margin:0;padding-left:20px}.route a{color:#fff}
 /* product grid */
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 18px}
@@ -270,3 +270,4 @@ body.focus .fctl{opacity:1;pointer-events:auto}
 .pimg{width:96px;height:96px;object-fit:contain;background:#fff;border-radius:14px;border:1px solid var(--line);margin-bottom:12px}
 @media (max-width:980px){.fan{padding-top:8px}.fan img{width:96px;height:96px;border-radius:12px}.fan img+img{margin-left:-30px}.fan.one img{width:140px;height:140px}}
 @media (max-width:560px){.pth{width:64px;height:64px}}
+.lgroup a.onepk{display:block;border:0;padding:0 0 10px 56px;font-size:13.5px;color:var(--bronze)}
