@@ -118,7 +118,7 @@ for p in raw:
         nice = "The 1 Package: " + re.sub(r"^The 1 Package: All-Inclusive (Louisiana )?", "", p["title"]).replace(" Contractor Exam, Licensing & Business Setup Solution", "").replace(" Licensing & Business Setup", "").strip() + ", exam, license and business setup"
     item = dict(title=p["title"].strip(), nice=nice, cls=c, slug=slug, tkey=tkey, tlabel=tlabel, torder=torder, twhat=twhat,
                 ship=tdeliv == "ship", price=price, variant=str(v["legacyResourceId"]), sku=v.get("sku") or str(v["legacyResourceId"]),
-                img=img.get("url"), alt=(img.get("altText") or nice).strip(), raw_desc=p.get("description") or "",
+                img=img.get("url"), alt=(img.get("altText") or nice).strip().replace("Lousiana", "Louisiana"), raw_desc=p.get("description") or "",
                 handle=p["handle"], year=yr, ptype_raw=p.get("productType") or "")
     item["url"] = f"/{c}/{slug}/"
     item["cart"] = f"https://1examprep.com/cart/{item['variant']}:1"
@@ -316,6 +316,11 @@ def relativize(path, content):
 def write(path, content, sitemap=True, priority="0.6"):
     fp = os.path.join(OUT, path.strip("/"), "index.html") if not path.endswith(".html") else os.path.join(OUT, path.strip("/"))
     os.makedirs(os.path.dirname(fp) or ".", exist_ok=True)
+    if '<div class="phead">' in content and 'class="fan' not in content.split('<div class="layout">')[0]:
+        feat = [BYV[v] for v in CFG["featured"] if v in BYV and BYV[v]["img"]]
+        k = sum(map(ord, path)) % max(1, len(feat))
+        pick = (feat[k:] + feat[:k])[:3]
+        content = re.sub(r'(<div class="phead"><div>.*?</div></div>)(</div>)?(<div class="layout">)', lambda m: m.group(1) + fan(pick) + (m.group(2) or "") + m.group(3), content, count=1, flags=re.S)
     open(fp, "w").write(relativize(path, content))
     WRITTEN.append(os.path.relpath(fp, OUT))
     if sitemap:
@@ -325,6 +330,49 @@ def write(path, content, sitemap=True, priority="0.6"):
 def cover(c, big=False):
     lab, bg, fg, acc = gcol(c)
     return f'<div class="cover" style="background:{bg};color:{fg};--acc:{acc}" aria-hidden="true"><span>Louisiana</span><b>{e(C[c]["short"])}</b><span>{e(C[c]["code"])}</span></div>'
+
+
+TYPE_PREF = {"books": 0, "tabbed": 1, "guide": 2, "course": 3, "questions": 4, "cards": 5}
+
+
+def class_imgs(c, n=3):
+    """Real product photos for a license: book and guide packages first, current editions only."""
+    items = [x for x in by_class.get(c, []) if x["img"] and not x["old"]] or [x for x in by_class.get(c, []) if x["img"]]
+    items = sorted(items, key=lambda x: (TYPE_PREF.get(x["tkey"], 9), x["price"]))
+    out, seen = [], set()
+    for x in items:
+        if x["img"] not in seen:
+            out.append(x)
+            seen.add(x["img"])
+    return out[:n]
+
+
+def thumb(c, size=44):
+    im = class_imgs(c, 1)
+    if not im:
+        return f'<i class="lth lth-c" style="background:{gcol(c)[1]}" aria-hidden="true"></i>'
+    x = im[0]
+    return f'<img class="lth" src="{e(x["img"])}&width={size * 2}" alt="{e(C[c]["name"])} study package" width="{size}" height="{size}" loading="lazy">'
+
+
+def fan(items, cls="fan"):
+    imgs = "".join(f'<img src="{e(x["img"])}&width=420" alt="{e(x["alt"])}" width="180" height="180" loading="lazy">' for x in items if x.get("img"))
+    return f'<div class="{cls}">{imgs}</div>' if imgs else ""
+
+
+def post_imgs(post, n=3):
+    out = []
+    for c in post.get("classes", []):
+        for x in class_imgs(c, n):
+            if x not in out:
+                out.append(x)
+    return out[:n]
+
+
+def post_li(p, hid):
+    im = post_imgs(p, 1)
+    img = f'<img class="pth" src="{e(im[0]["img"])}&width=240" alt="{e(im[0]["alt"])}" width="120" height="120" loading="lazy">' if im else ""
+    return f'<li><a href="/blog/{p["slug"]}/">{img}<span><h3 id="{hid}">{e(p["title"])}</h3><p>{e(p["description"])}</p></span></a></li>'
 
 
 def pcard(p):
@@ -554,7 +602,7 @@ def class_page(c):
     if g != "start":
         rel = ["business-and-law"] + rel
     related = f'<section>{h2(f"Which licenses are related to {short}?")}<p>Classifications in the same group, and the guides that explain the whole process:</p><ul class="related">' + "".join(
-        f'<li><a href="{cls_url(x)}">{e(C[x]["short"])}</a></li>' for x in rel[:8]) + '<li><a href="/how-to-get-licensed/">How to get licensed</a></li><li><a href="/licenses/">All licenses</a></li></ul></section>'
+        f'<li><a href="{cls_url(x)}">{thumb(x, 28)}{e(C[x]["short"])}</a></li>' for x in rel[:8]) + '<li><a href="/how-to-get-licensed/">How to get licensed</a></li><li><a href="/licenses/">All licenses</a></li></ul></section>'
     srcs = [("the LSLBC exams and classifications list", LSLBC_CLASSES), ("LSLBC license types", LSLBC_TYPES), ("the LSLBC PSI testing notice", LSLBC_PSI)]
     if g == "electrician":
         srcs = [("New Orleans Class A license", NOLA_A), ("New Orleans Class D license", NOLA_D), ("LSLBC license types", LSLBC_TYPES)]
@@ -584,7 +632,7 @@ def class_page(c):
           dict(itemlist_ld(items, path, f"{name} study packages"), **{"@id": SITE + path + "#list"}), faq_ld(faq), crumbs_ld(bc, path)]
     page = (head(title, desc, path, ld) + body_open() + header("/licenses/") + crumbs(bc) +
             f'<div class="wrap"><div class="phead"><div><div class="kicker">{e(GROUPS[g][0])} · {e(d["code"])}</div><h1>{e(h1t)}</h1>'
-            f'<div class="meta-line">{len(items)} packages · {money(lo)} to {money(hi)} · <time datetime="{UPDATED}">Updated {UPDATED_TEXT}</time></div></div>{cover(c)}</div>'
+            f'<div class="meta-line">{len(items)} packages · {money(lo)} to {money(hi)} · <time datetime="{UPDATED}">Updated {UPDATED_TEXT}</time></div></div>{fan(class_imgs(c)) or cover(c)}</div>'
             f'<div class="layout">{main}{side}</div></div>' + footer())
     write(path, page, priority="0.8")
 
@@ -649,7 +697,7 @@ def product_page(p):
     ld = [prod, webpage_ld(p["nice"], path, desc, "ItemPage", {"@id": url + "#product"}), faq_ld(faq), crumbs_ld(bc, path)]
     page = (head(title, desc, path, ld, ogtype="product") + body_open() + header("/licenses/") + crumbs(bc) +
             f'<div class="wrap"><div class="phead"><div><div class="kicker">{e(p["tlabel"])} · {e(short)}</div><h1>{e(p["nice"])}</h1>'
-            f'<div class="meta-line">{money(p["price"])} · <time datetime="{UPDATED}">Updated {UPDATED_TEXT}</time></div></div>{cover(c)}</div>'
+            f'<div class="meta-line">{money(p["price"])} · <time datetime="{UPDATED}">Updated {UPDATED_TEXT}</time></div></div>{fan([p], "fan one") or cover(c)}</div>'
             f'<div class="layout">{main}{side}</div></div>' + footer())
     write(path, page, priority="0.6")
 
@@ -663,7 +711,7 @@ def licenses_page():
         if not cs:
             continue
         lab, bg = GROUPS[g][0], GROUPS[g][1]
-        lis = "".join(f'<li><a href="{cls_url(c)}">{e(C[c]["name"])} <span>{e(C[c]["code"])} · from {money(price_range(by_class[c])[0])}</span></a></li>' for c in cs)
+        lis = "".join(f'<li><a href="{cls_url(c)}">{thumb(c)}<b>{e(C[c]["name"])}</b> <span>{e(C[c]["code"])} · from {money(price_range(by_class[c])[0])}</span></a></li>' for c in cs)
         intro = license_sentence(cs[0])
         secs += f'<section class="lgroup" id="{g}">{h2(lab, g)}<p>{intro}</p><ul>{lis}</ul></section>'
     n = len(CLASS_LIST)
@@ -714,7 +762,7 @@ def featured_books():
         cat = catmap.get(v) or cats[C[p["cls"]]["group"]]
         note = clean_sentences(p["raw_desc"], 26) or f"{p['twhat'].capitalize()} for the Louisiana {C[p['cls']]['short']} exam."
         out.append(f'<li data-v="{v}" data-price="{p["price"]:.2f}" data-cat="{e(cat)}" data-fmt="{e(p["tlabel"])}" data-exam="{e(exams.get(v, C[p["cls"]]["short"]))}" '
-                   f'data-ship="{"Free USPS" if p["ship"] else "Email"}" data-c="{pal[i % 12]}"><a href="{p["url"]}">{e(p["nice"])}</a> <span>{e(note)}</span> ({money(p["price"])})</li>')
+                   f'data-ship="{"Free USPS" if p["ship"] else "Email"}" data-img="{e((p["img"] or "") + ("&width=240" if p["img"] else ""))}" data-c="{pal[i % 12]}"><a href="{p["url"]}">{e(p["nice"])}</a> <span>{e(note)}</span> ({money(p["price"])})</li>')
     return "".join(out)
 
 
@@ -746,7 +794,7 @@ def home_page():
         if not cs:
             continue
         groups += f'<div class="lgroup"><h3 id="{g}-home"><i style="background:{GROUPS[g][1]}" aria-hidden="true"></i>{e(GROUPS[g][0])}</h3><ul>' + "".join(
-            f'<li><a href="{cls_url(c)}">{e(C[c]["short"])} <span>from {money(price_range(by_class[c])[0])}</span></a></li>' for c in cs[:7]) + (
+            f'<li><a href="{cls_url(c)}">{thumb(c, 36)}<b>{e(C[c]["short"])}</b> <span>from {money(price_range(by_class[c])[0])}</span></a></li>' for c in cs[:7]) + (
             f'<li><a href="/licenses/#{g}">{len(cs) - 7} more <span>see all</span></a></li>' if len(cs) > 7 else "") + "</ul></div>"
     fmt = defaultdict(list)
     for p in products:
@@ -757,7 +805,7 @@ def home_page():
                 '<tr><td><a href="/building-construction/">Building Construction</a></td><td class="num">115</td><td>Open book</td><td class="num">70</td></tr>'
                 '<tr><td><a href="/residential-construction/">Residential Construction</a></td><td class="num">80</td><td>Closed book, 4 hours</td><td class="num">70</td></tr>'
                 '<tr><td><a href="/electrical-statewide/">Electrical Work (Statewide)</a></td><td class="num">80</td><td>Open book, 4 hours</td><td class="num">70</td></tr></tbody></table></div>')
-    posts = "".join(f'<li><a href="/blog/{p["slug"]}/"><h3 id="post-{p["slug"][:40]}">{e(p["title"])}</h3><p>{e(p["description"])}</p></a></li>' for p in POSTS[:5])
+    posts = "".join(post_li(p, "post-" + p["slug"][:40]) for p in POSTS[:5])
     faq = [("Who licenses contractors in Louisiana?", "The Louisiana State Licensing Board for Contractors (LSLBC) in Baton Rouge licenses commercial, residential, home improvement and mold remediation contractors statewide."),
            ("How many questions are on the Louisiana Business and Law exam?", "50 questions. It takes about 30 to 45 minutes in the LSLBC portal and you need a 70 to pass."),
            ("Who gives the Louisiana trade exams?", "PSI Services. All LSLBC trade exams moved to PSI on August 5, 2025."),
@@ -787,7 +835,7 @@ def home_page():
 <a class="scrollcue" href="#content">How Louisiana licensing works</a>
 <div class="switch" role="group" aria-label="Layout"><button id="swOrbit" class="on" type="button">Orbit</button><button id="swGrid" type="button">Grid</button></div>
 </section>
-<div class="panel" id="panel" aria-live="polite"><div class="k" id="pK"></div><div class="ttl" id="pT"></div><div class="by" id="pB"></div>
+<div class="panel" id="panel" aria-live="polite"><img id="pImg" class="pimg" src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" alt="Package photo" width="96" height="96"><div class="k" id="pK"></div><div class="ttl" id="pT"></div><div class="by" id="pB"></div>
 <div class="meta"><div><small>Format</small><b id="pF"></b></div><div><small>Price</small><b id="pP"></b></div><div><small>Delivery</small><b id="pS"></b></div></div>
 <p class="note" id="pN"></p><div class="btns"><a class="btn" id="pBuy" href="https://1examprep.com/cart">Buy now</a><button class="btn ghost" id="pAdd" type="button" data-add data-v="" data-t="" data-p="0" data-c="" data-u="/">Add to shelf</button><button class="btn ghost" id="pRead" type="button">Look inside</button></div>
 <a class="more" id="pMore" href="/licenses/">Full package details</a></div>
@@ -800,6 +848,7 @@ def home_page():
 <section>{h2("How do I get a Louisiana contractor license?")}<p>The LSLBC process runs in four steps, and the board emails you at each one. The full walkthrough, with the financial statement and insurance rules, is in the <a href="/how-to-get-licensed/">Louisiana license guide</a>.</p>{steps}</section>
 <section>{h2("Which license type do I need?")}<p>The LSLBC issues four license types. The dollar figure is the full contract price, labor and materials included, from the board's license types page.</p>{types_tbl}</section>
 <section>{h2("Which Louisiana classification are you testing for?")}<p>Each license page has the exam facts, the license steps and every package with Buy now links. The <a href="/licenses/">license index</a> lists all {n}.</p><div class="lgroups">{groups}</div></section>
+<section>{h2("Which Louisiana packages are on the shelf?")}<p>The twelve books in the shelf above, with photos, prices and Buy now links. Every license page has the full list.</p><ul class="grid">{"".join(pcard(BYV[v]) for v in CFG["featured"][:8] if v in BYV)}</ul></section>
 <section>{h2("What are the Louisiana exams like?")}<p>Figures from the LSLBC candidate bulletins and the board's application page. PSI now publishes the bulletins, so check yours before test day; the <a href="/free-practice-test/">free practice test</a> is a quick way to see where you stand.</p>{exam_tbl}</section>
 <section>{h2("Which study format should I choose?")}<p>Every format is sold per classification, so you only buy the references your exam lists. Prices are the lowest in each format across the {len(products)} Louisiana packages.</p><div class="tbl"><table><thead><tr><th>Format</th><th>What you get</th><th>From</th><th>Packages</th></tr></thead><tbody>{fmt_rows}</tbody></table></div></section>
 <section>{h2("What should I read first?")}<p>Start with these guides from the blog; all {len(POSTS)} are on the <a href="/blog/">blog page</a>.</p><ul class="posts">{posts}</ul></section>
@@ -866,7 +915,7 @@ def guide_page():
             f'<div class="wrap"><div class="phead"><div><div class="kicker">The license guide</div><h1>How to get a Louisiana contractor license</h1>'
             f'<div class="meta-line">8 steps · <time datetime="{UPDATED}">Updated {UPDATED_TEXT}</time></div></div></div>'
             f'<div class="layout">{main}<aside class="side">{route_card()}<div class="card"><h2>Popular licenses</h2><ul class="related">' +
-            "".join(f'<li><a href="{cls_url(c)}">{e(C[c]["short"])}</a></li>' for c in ["building-construction", "residential-construction", "electrical-statewide", "hvac-refrigeration", "mechanical-work", "business-and-law"]) +
+            "".join(f'<li><a href="{cls_url(c)}">{thumb(c, 28)}{e(C[c]["short"])}</a></li>' for c in ["building-construction", "residential-construction", "electrical-statewide", "hvac-refrigeration", "mechanical-work", "business-and-law"]) +
             f'</ul></div>{help_card()}</aside></div></div>' + footer())
     write(path, page, priority="0.9")
 
@@ -1042,7 +1091,7 @@ def blog_pages():
         byline = f'<div class="byline"><i aria-hidden="true">MA</i><span>By {e(CFG["author"])} · Published <time datetime="{p["date"]}">{blogkit.nice_date(p["date"])}</time> · {p["minutes"]} min read</span></div>'
         page = (head(fit(p["seo_title"], ""), desc_fit(p["description"]), path, ld, ogtype="article", published=p["date"], modified=p.get("updated", p["date"])) +
                 body_open() + header("/blog/") + crumbs(bc) +
-                f'<div class="wrap"><div class="phead"><div><div class="kicker">{e(p["kicker"])}</div><h1>{e(p["title"])}</h1>{byline}</div></div>'
+                f'<div class="wrap"><div class="phead"><div><div class="kicker">{e(p["kicker"])}</div><h1>{e(p["title"])}</h1>{byline}</div>{fan(post_imgs(p))}</div>'
                 f'<div class="layout">{main}<aside class="side">{route_card()}{help_card()}</aside></div></div>' + footer())
         write(path, page, priority="0.7")
     # index
@@ -1061,7 +1110,7 @@ def blog_pages():
            ("Do posts link to packages?", "Yes. Each post ends with packages for the exams it covers.")]
     third = (len(POSTS) + 2) // 3
     groups3 = [POSTS[:third], POSTS[third:2 * third], POSTS[2 * third:]]
-    mk = lambda ps: "".join(f'<li><a href="/blog/{p["slug"]}/"><h3 id="{p["slug"][:50]}">{e(p["title"])}</h3><p>{e(p["description"])}</p></a></li>' for p in ps)
+    mk = lambda ps: "".join(post_li(p, p["slug"][:50]) for p in ps)
     secs = [("Where should I start?", f"<p>{len(POSTS)} guides in reading order. These cover the license process, Business and Law and the core exams.</p><ul class=\"posts\">{mk(groups3[0])}</ul>"),
             ("Which guides cover specific trades?", f"<p>Single trades and local licenses: electrical, HVAC, mechanical, site work, roofing, pools and New Orleans.</p><ul class=\"posts\">{mk(groups3[1])}</ul>"),
             ("Which guides help with studying and buying?", f"<p>Bulletins, tabbed books, rentals, classification codes and setting up the business.</p><ul class=\"posts\">{mk(groups3[2])}</ul>")]

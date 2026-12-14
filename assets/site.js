@@ -114,7 +114,7 @@
   var phase = 0, phaseV = 0, layout = RM ? "grid" : "orbit", focus = -1, hover = -1, drag = null, spin = null, filterCat = null, filterQ = "", t0 = performance.now();
   var books = [].slice.call(d.querySelectorAll("#books li")).map(function (li, i) {
     var c = li.dataset.c.split(","), a = li.querySelector("a");
-    var b = {i: i, title: a.textContent, url: a.getAttribute("href").replace(/^(\.\.\/)+|^\.\//, "/"), note: li.querySelector("span").textContent, v: li.dataset.v, price: li.dataset.price, cat: li.dataset.cat, fmt: li.dataset.fmt, exam: li.dataset.exam, ship: li.dataset.ship,
+    var b = {i: i, title: a.textContent, url: a.getAttribute("href").replace(/^(\.\.\/)+|^\.\//, "/"), note: li.querySelector("span").textContent, v: li.dataset.v, price: li.dataset.price, cat: li.dataset.cat, fmt: li.dataset.fmt, exam: li.dataset.exam, ship: li.dataset.ship, img: li.dataset.img,
       cover: c[0], spine: c[1], endp: c[2], fg: c[3], acc: c[4], tilt: TILT[i % 12], seed: Math.sin(i * 91.7) * .5 + .5, p: {}, v_: {}, tg: {}, active: true, released: RM, openT: 0};
     KEYS.forEach(function (k) { b.p[k] = 0; b.v_[k] = 0; b.tg[k] = 0; }); b.p.s = .15;
     return b;
@@ -209,7 +209,7 @@
     focus = i; var b = books[i]; $("tip").classList.remove("on"); d.body.classList.add("focus", "lock"); hover = -1; b.openT = 0;
     $("pK").textContent = b.cat + " · " + b.exam; $("pT").textContent = b.title; $("pB").textContent = "For the Louisiana " + b.exam + " exam";
     $("pF").textContent = b.fmt; $("pP").textContent = fmtP(b.price); $("pS").textContent = b.ship; $("pN").textContent = b.note;
-    $("pBuy").href = CART + b.v + ":1"; $("pBuy").textContent = "Buy now · " + fmtP(b.price); $("pMore").href = rel(b.url);
+    $("pBuy").href = CART + b.v + ":1"; $("pBuy").textContent = "Buy now · " + fmtP(b.price); $("pMore").href = rel(b.url); var pi = $("pImg"); if (b.img) { pi.src = b.img; pi.alt = b.title; pi.hidden = false; } else { pi.hidden = true; }
     var add = $("pAdd"); add.dataset.v = b.v; add.dataset.t = b.title; add.dataset.p = b.price; add.dataset.c = b.cover; add.dataset.u = b.url; renderShelf();
     clearTimeout(b._ot); b._ot = setTimeout(function () { if (focus === i) b.openT = .92; }, 650);
   }
