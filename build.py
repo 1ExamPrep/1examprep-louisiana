@@ -1213,12 +1213,14 @@ def blog_pages():
            ("Are the exam figures official?", "They come from the LSLBC bulletins and pages linked in each post. PSI publishes the current bulletins."),
            ("Can I suggest a topic?", "Yes, through the contact page."),
            ("Do posts link to packages?", "Yes. Each post ends with packages for the exams it covers.")]
-    third = (len(POSTS) + 2) // 3
-    groups3 = [POSTS[:third], POSTS[third:2 * third], POSTS[2 * third:]]
     mk = lambda ps: "".join(post_li(p, p["slug"][:50]) for p in ps)
-    secs = [("Where should I start?", f"<p>{len(POSTS)} guides in reading order. These cover the license process, Business and Law and the core exams.</p><ul class=\"posts\">{mk(groups3[0])}</ul>"),
-            ("Which guides cover specific trades?", f"<p>Single trades and local licenses: electrical, HVAC, mechanical, site work, roofing, pools and New Orleans.</p><ul class=\"posts\">{mk(groups3[1])}</ul>"),
-            ("Which guides help with studying and buying?", f"<p>Bulletins, tabbed books, rentals, classification codes and setting up the business.</p><ul class=\"posts\">{mk(groups3[2])}</ul>")]
+    heads = [("Where should I start?", "The license process, Business and Law, NASCLA and the core exams."),
+             ("Which guides cover electrical, mechanical and site trades?", "Electrical, HVAC, mechanical, site work, roofing, pools and New Orleans."),
+             ("Which guides help with studying and buying?", "Qualifiers, money rules, bulletins, tabbed books, rentals and setting up the business."),
+             ("Which guides cover building trades?", "Carpentry, flooring, plaster, insulation, foundations and steel."),
+             ("Which guides cover heavy, utility and code work?", "Drilling, public works, power lines, controls, railroads, elevators and ICC exams.")]
+    size = max(1, -(-len(POSTS) // len(heads)))
+    secs = [(heads[i][0], f"<p>{heads[i][1]}</p><ul class=\"posts\">{mk(POSTS[i * size:(i + 1) * size])}</ul>") for i in range(len(heads)) if POSTS[i * size:(i + 1) * size]]
     body = "".join(f"<section>{h2(t)}{b}</section>" for t, b in secs)
     tk = [f"{len(POSTS)} guides, each over 1,200 words with sources.", "Written from LSLBC, PSI, ICC and Louisiana law.", "Each guide ends with packages for its exam.", f"Written by {CFG['author']}."]
     main = f'<main id="content"><section><p class="lead">{lead}</p>{takeaways(tk)}</section>{body}{faq_html(faq, "What do readers ask about the blog?")}{sources_html([("the LSLBC", LSLBC), ("the PSI Louisiana page", PSI_LA)])}</main>'
