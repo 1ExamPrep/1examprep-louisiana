@@ -49,9 +49,9 @@ def wc(t):
     return len(re.findall(r"[A-Za-z0-9$%][\w$%,.'’-]*", re.sub(r"<[^>]+>", " ", t)))
 
 
-def fit(title, tail=" | Louisiana Exam Prep", lo=30, hi=60):
-    """Title tag of 30 to 60 characters, important words first."""
-    for t in (title + tail, title + " | Louisiana", title):
+def fit(title, tail=" | Pass Your Louisiana Contractor Exam", lo=30, hi=60):
+    """Title tag of 30 to 60 characters, important words first; the brand name is added whenever it fits."""
+    for t in (title + " | " + BRAND, title + tail, title):
         if lo <= len(t) <= hi:
             return t
     t = title
@@ -863,7 +863,7 @@ def home_page():
             "itemListElement": [{"@type": "ListItem", "position": i, "url": SITE + BYV[v]["url"], "name": BYV[v]["nice"]} for i, v in enumerate(CFG["featured"], 1) if v in BYV]}
     ld = [org, site, webpage_ld("Louisiana contractor exam prep", "/", desc), feat, faq_ld(faq), crumbs_ld([("Home", "/")], "/")]
     extra = f'<script type="application/json" id="licdata">{licdata}</script>\n'
-    page = head("Louisiana Contractor Exam Prep | LSLBC and PSI Books", desc, path, ld, extra) + body_open("home") + hero + main + footer()
+    page = head("Pass Your Louisiana Contractor Exam | LSLBC and PSI Prep", desc, path, ld, extra) + body_open("home") + hero + main + footer()
     write(path, page, priority="1.0")
 
 
@@ -1003,7 +1003,7 @@ def contact_page():
            ("Can I change an order?", "Call as soon as possible; orders ship quickly and all sales are final once shipped."),
            ("Are you the licensing board?", "No. This is a 1 Exam Prep website and is not affiliated with the LSLBC, PSI, ICC or NASCLA."),
            ("Where are you located?", "1 Exam Prep serves Louisiana candidates by phone, email and mail from 1examprep.com.")]
-    simple_page("/contact/", "Contact", "Contact Pass Your Louisiana Contractor Exam", fit("Contact Us | Louisiana Contractor Exam Prep", ""),
+    simple_page("/contact/", "Contact", "Contact Pass Your Louisiana Contractor Exam", fit("Contact Us"),
                 "Contact Pass Your Louisiana Contractor Exam: call (877) 775-9400 or email sales@1examprep.com for help choosing the right Louisiana exam package.",
                 f"Reach us by phone at {PHONE} or by email at {EMAIL} for help choosing a Louisiana exam package, checking an order, or setting up a license application. Tell us the classification and exam date, and we match the package to your bulletin before you buy.",
                 ["Phone: " + PHONE + ".", "Email: " + EMAIL + ".", "Replies usually within 1 business day.", "Not affiliated with the LSLBC or PSI."],
@@ -1026,7 +1026,7 @@ def about_page():
            ("How often is the site updated?", "Whenever a rule changes, and product prices update when the store changes."),
            ("How do I report an error?", "Use the contact page or email us.")]
     org = dict(ORG, **{"@context": "https://schema.org"})
-    simple_page("/about/", "About", "About Pass Your Louisiana Contractor Exam", fit("About Us | Pass Your Louisiana Contractor Exam", ""),
+    simple_page("/about/", "About", "About Pass Your Louisiana Contractor Exam", fit("About Us"),
                 "About Pass Your Louisiana Contractor Exam, a 1 Exam Prep website for Louisiana contractor exam books, courses and practice tests.",
                 "Pass Your Louisiana Contractor Exam is a 1 Exam Prep website that puts the Louisiana licensing rules and the matching study books, courses and practice tests on one shelf. 1 Exam Prep fulfils every order, and the site is not affiliated with any licensing board.",
                 ["A 1 Exam Prep website.", f"{len(products)} packages for {len(CLASS_LIST)} Louisiana licenses.", "Every fact links to its source.", "Not affiliated with the LSLBC, PSI, ICC or NASCLA."],
