@@ -8,7 +8,7 @@
   "phoneTel": "+18777759400",
   "email": "sales@1examprep.com",
   "repo": "1ExamPrep/1examprep-louisiana",
-  "writeCname": false,
+  "writeCname": true,
   "writeCname_help": "false while testing on https://1examprep.github.io/1examprep-louisiana/. Set true (and add the domain in GitHub Pages settings) when DNS for passyourlouisianacontractorexam.com is ready.",
   "shopifyCollectionId": "415587533",
   "shopifyCollectionId_help": "Louisiana Contractor License collection (smart collection). Use this ID when connecting the site in the dashboard.",
