@@ -10,7 +10,7 @@ Pillar: the license guide. Cluster: one page per license or classification. Leaf
 - [All Louisiana licenses](https://passyourlouisianacontractorexam.com/licenses/): index of the 50 license pages, grouped as the LSLBC groups them.
 - [FAQ](https://passyourlouisianacontractorexam.com/faq/): 28 short answers.
 - [Free practice test](https://passyourlouisianacontractorexam.com/free-practice-test/): 14 original questions with explanations.
-- [Blog](https://passyourlouisianacontractorexam.com/blog/): 37 long guides.
+- [Blog](https://passyourlouisianacontractorexam.com/blog/): 42 long guides.
 
 ## Key Louisiana facts (checked December 12, 2026)
 
@@ -152,6 +152,11 @@ Pillar: the license guide. Cluster: one page per license or classification. Leaf
 - [Louisiana Electrical Transmission Lines license (3.2)](https://passyourlouisianacontractorexam.com/blog/louisiana-electrical-transmission-lines-license/): Electrical Transmission Lines is LSLBC subclassification 3.2, under Heavy Construction and Electrical. When line contractors need it, the exam topics and the book package.
 - [Louisiana Electrical Controls, Instrumentation and Calibration license (5.1)](https://passyourlouisianacontractorexam.com/blog/louisiana-electrical-controls-instrumentation-license/): Electrical Controls and Instrumentation and Calibration is LSLBC subclassification 5.1 under Electrical. When instrument contractors need it and how to prepare.
 - [Louisiana Railroads license (3.6): track and railroad construction](https://passyourlouisianacontractorexam.com/blog/louisiana-railroad-contractor-license/): Railroads is LSLBC subclassification 3.6 under Heavy Construction. When track and railroad contractors need it, what the exam covers and the $1,145 book package.
+- [Louisiana Elevators, Escalators and Conveyors license: LSLBC and the Fire Marshal](https://passyourlouisianacontractorexam.com/blog/louisiana-elevator-escalator-conveyor-license/): Elevator work in Louisiana involves two regulators: the LSLBC classification for contracting and the State Fire Marshal for conveyance firms and mechanics. How they fit.
+- [ICC Building Contractor exams A, B and C (F11 to F13, G11 to G13) for Louisiana contractors](https://passyourlouisianacontractorexam.com/blog/icc-building-contractor-exams-louisiana/): The ICC National Standard General (A), Building (B) and Residential (C) contractor exams: what each covers, where Louisiana contractors use them, and courses from $195.
+- [ICC Master Mechanical exam (F29 and G29): who in Louisiana needs it](https://passyourlouisianacontractorexam.com/blog/icc-master-mechanical-exam-louisiana/): The ICC National Standard Master Mechanical exam, F29 and G29: what it covers, how it relates to New Orleans and LSLBC mechanical licensing, and courses at $195 and $250.
+- [Louisiana code enforcement officer registration and the ICC CE-O exam](https://passyourlouisianacontractorexam.com/blog/louisiana-code-enforcement-officer-certification/): Since January 1, 2007, Louisiana code enforcement officers register with the LSUCCC. How registration works, where the ICC CE-O exam fits, and the $395 book package.
+- [NEC webinar and OSHA 1926 practice exam: code courses for Louisiana contractors](https://passyourlouisianacontractorexam.com/blog/nec-and-osha-code-courses-for-louisiana-contractors/): Two study aids that help across many Louisiana exams: the five-part National Electrical Code webinar series ($395) and the OSHA 29 CFR 1926 online practice exam ($59.95).
 
 ## Contact
 
